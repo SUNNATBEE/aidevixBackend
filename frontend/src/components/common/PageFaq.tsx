@@ -16,7 +16,7 @@ export default function PageFaq({ title, url, items }: Props) {
     })),
   };
   return (
-    <section className="mx-auto max-w-5xl px-4 pb-20 sm:px-6">
+    <section className="mx-auto max-w-5xl px-4 pb-20 font-sans sm:px-6">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: safeJsonLd(schema) }} />
       <h2 className="font-display text-2xl font-black tracking-[-0.02em] mb-8">{title}</h2>
       <div className="grid gap-x-12 gap-y-8 md:grid-cols-2">
