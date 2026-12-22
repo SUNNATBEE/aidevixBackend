@@ -33,7 +33,7 @@ const appSchema = {
   license: `${CLI_REPO}/blob/main/LICENSE`,
   sameAs: CLI_REPO,
   downloadUrl: CLI_RELEASES,
-  author: { '@type': 'Person', name: 'SUNNATBEE', url: 'https://github.com/SunnatbekYusupovTech' },
+  author: { '@type': 'Person', '@id': 'https://sunnatbekyusupov.uz/#person', name: 'Sunnatbek Yusupov', url: 'https://sunnatbekyusupov.uz' },
   offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
   dateModified: CLI_UPDATED,
 };
@@ -222,7 +222,8 @@ export default function CliPage() {
         <section className="mt-16">
           <h2 className={h2}>Kalitlar va ma&apos;lumotlar bilan nima bo&apos;ladi?</h2>
           <ul className={`${prose} max-w-3xl list-disc space-y-2 pl-5 marker:text-primary`}>
-            <li>Aidevix parol va API kalitlaringizni ko&apos;rmaydi va saqlamaydi; ularni agentning o&apos;z ko&apos;rsatmasi bo&apos;yicha o&apos;zingiz kiritasiz.</li>
+            <li>Aidevix parol va API kalitlaringizni saqlamaydi; ularni agentning o&apos;z ko&apos;rsatmasi bo&apos;yicha o&apos;zingiz kiritasiz.</li>
+            <li>Modellar rejimi (<code className="font-mono">aidevix --models</code>) kerakli API kalitni muhit o&apos;zgaruvchisidan o&apos;qiydi.</li>
             <li>Uchinchi tomon o&apos;rnatuvchilari (npm, pip, curl) faqat ruxsatingiz bilan ishga tushiriladi.</li>
             <li>Shell sozlama faylini (<code className="font-mono">.bashrc</code>, <code className="font-mono">.zshrc</code> va boshqalar) o&apos;zgartirishdan oldin zaxiralaydi.</li>
             <li>Har agent necha marta ishlatilgani lokal sanaladi va shu kompyuterda qoladi.</li>

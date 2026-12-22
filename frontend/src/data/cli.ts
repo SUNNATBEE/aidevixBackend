@@ -22,7 +22,7 @@ export const INSTALL_BLOCKS: { title: string; note?: string; code: string }[] = 
     title: 'Windows: CRYPT_E_NO_REVOCATION_CHECK xatosi chiqsa',
     code: `curl --ssl-no-revoke -fsSL ${BOOTSTRAP} | bash`,
   },
-  { title: 'npm', note: "Node.js va ishga tushishi uchun bash kerak.", code: 'npm install -g aidevix' },
+  { title: 'npm', note: "Node.js va ishga tushishi uchun bash kerak. macOS'da yuqoridagi curl buyrug'ini tanlang.", code: 'npm install -g aidevix' },
   { title: 'Scoop (Windows)', code: `scoop bucket add aidevix ${CLI_REPO}\nscoop install aidevix` },
   {
     title: "Qo'lda: git clone",
