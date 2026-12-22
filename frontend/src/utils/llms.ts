@@ -144,7 +144,7 @@ function articleMarkdown(a: BlogArticle): string {
   const faq = a.faq?.length
     ? `\n\n### Ko'p beriladigan savollar\n\n${a.faq.map((f) => `**${f.q}**\n${f.a}`).join('\n\n')}`
     : '';
-  return `## ${a.title}\n\nURL: ${BASE}/blog/${a.slug}\nYangilangan: ${a.updated || a.date}\n\n${body}${faq}`;
+  return `## ${a.title}\n\nURL: ${BASE}/blog/${a.slug}\nYangilangan: ${a.updated || a.date}\n\n${a.answer ? `${a.answer}\n\n` : ''}${body}${faq}`;
 }
 
 export async function buildLlmsFullTxt(): Promise<string> {

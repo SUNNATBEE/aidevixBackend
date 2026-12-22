@@ -21,6 +21,8 @@ export type BlogArticle = {
   readMinutes: number;
   // Muallif — Person schema (E-E-A-T). Belgilanmasa Organization (Aidevix).
   author?: 'sunnatbek';
+  // H1 ostida ko'rinadigan 40–60 so'zli to'g'ridan-to'g'ri javob; bo'lmasa excerpt chiqadi.
+  answer?: string;
   excerpt: string;
   blocks: ArticleBlock[];
   faq?: { q: string; a: string }[];
@@ -34,8 +36,8 @@ export const BLOG_ARTICLES: BlogArticle[] = [
   {
     slug: 'claude-code-nima-qollanma',
     title: 'Claude Code nima va undan qanday foydalanish kerak',
-    description:
-      "Claude Code — terminalda ishlaydigan AI dasturlash agenti. O'zbek tilida to'liq qo'llanma: o'rnatish, asosiy buyruqlar, CLAUDE.md va amaliy maslahatlar.",
+    seoTitle: "Claude Code nima va qanday ishlatiladi: qo'llanma",
+    description: "Claude Code nima, qanday o'rnatiladi, qaysi hisob kerak, CLAUDE.md fayli nima uchun va /init, /model, /clear kabi buyruqlar — o'zbek tilida.",
     keywords: [
       'claude code', 'claude code o\'zbek', 'claude code qanday ishlatiladi',
       'ai bilan kod yozish', 'anthropic claude', 'claude code qo\'llanma',
@@ -44,27 +46,30 @@ export const BLOG_ARTICLES: BlogArticle[] = [
     category: 'ai',
     date: '2026-06-28',
     readMinutes: 8,
+    updated: '2026-12-23',
+    answer:
+      "Claude Code — Anthropic'ning AI dasturlash agenti: terminalda ishlaydi, loyiha fayllarini o'qiydi, tahrirlaydi va buyruqlarni bajaradi. Boshlash uchun uni o'rnating, loyiha papkasida claude buyrug'ini yozing va hisobingizga kiring. Buning uchun Pro, Max, Ultra, Team, Enterprise yoki Console hisobi kerak bo'ladi; bepul claude.ai rejasiga u kirmaydi.",
     excerpt:
       "Claude Code terminalda turib butun loyihangizni o'qiydi, tahrirlaydi va testdan o'tkazadi. Uni o'zbek tilida noldan o'rganamiz.",
     blocks: [
       { type: 'p', text: "Claude Code — Anthropic kompaniyasining buyruq qatori (terminal) orqali ishlaydigan AI dasturlash agenti. Oddiy chat-botdan farqi shundaki, u sizning butun loyihangizni o'qiy oladi, fayllarni o'zi tahrirlaydi, terminalda buyruqlar bajaradi va natijani tekshiradi — ya'ni haqiqiy dasturchi kabi ishlaydi." },
       { type: 'h2', text: 'Claude Code nima uchun kerak?' },
       { type: 'p', text: "An'anaviy AI yordamchilar sizga faqat kod parchasini qaytaradi va siz uni qo'lda joylashtiryapsiz. Claude Code esa kontekstni — papkalar tuzilishi, fayllar mazmuni, git tarixi — to'liq tushunadi va o'zgartirishni to'g'ridan-to'g'ri qiladi. Bu katta loyihalarda vaqtni bir necha barobar tejaydi." },
-      { type: 'h2', text: 'O\'rnatish' },
-      { type: 'p', text: "Claude Code Node.js muhitida ishlaydi. O'rnatish uchun terminalda quyidagi buyruqni bajaring va Anthropic akkauntingiz bilan tizimga kiring. So'ng loyiha papkangizda `claude` deb yozsangiz, agent ishga tushadi." },
+      { type: 'h2', text: "Claude Code qanday o'rnatiladi?" },
+      { type: 'p', text: "Anthropic tavsiya qiladigan usul — native o'rnatuvchi. O'rnatgach, loyiha papkangizda `claude` deb yozing va brauzerda hisobingizga kiring." },
       { type: 'ul', items: [
-        "Node.js 18+ o'rnatilgan bo'lishi kerak",
-        "npm orqali global o'rnatiladi",
-        "Birinchi ishga tushganda Anthropic akkaunti bilan login qilinadi",
+        "macOS, Linux, WSL: curl -fsSL https://claude.ai/install.sh | bash",
+        "Windows PowerShell: irm https://claude.ai/install.ps1 | iex",
+        "npm orqali: npm install -g @anthropic-ai/claude-code (Node.js 18 yoki yangiroq kerak)",
       ] },
       { type: 'h2', text: 'CLAUDE.md — loyiha xotirasi' },
       { type: 'p', text: "Eng muhim fayl — loyiha ildizidagi `CLAUDE.md`. Agent har safar shu faylni avtomatik o'qiydi. Unga stack, papkalar tuzilishi, qoidalar va muhim eslatmalarni yozib qo'ysangiz, Claude har gal kontekstni qaytadan tushuntirishga hojat qolmaydi. Bu — sizning loyihangiz uchun doimiy yo'riqnoma." },
-      { type: 'h2', text: 'Asosiy slash buyruqlar' },
+      { type: 'h2', text: "Claude Code'da qaysi asosiy buyruqlar bor?" },
       { type: 'ul', items: [
         "/init — loyiha uchun CLAUDE.md yaratadi",
-        "/review — kodni tekshiradi",
-        "/security-review — xavfsizlik auditi qiladi",
-        "/model — modelni almashtiradi (tez yoki kuchli)",
+        "/review — joriy o'zgarishlarni (diff) tekshiradi",
+        "/security-review — joriy branchdagi o'zgarishlarni xavfsizlik bo'yicha tekshiradi",
+        "/model — AI modelni almashtiradi",
         "/clear — kontekstni tozalaydi",
       ] },
       { type: 'h2', text: 'Amaliy maslahatlar' },
@@ -72,12 +77,15 @@ export const BLOG_ARTICLES: BlogArticle[] = [
       { type: 'cta', text: "Claude Code va boshqa AI vositalari uchun tayyor promptlar to'plamini ko'ring", href: '/prompts', label: 'Prompt kutubxonasi' },
     ],
     faq: [
-      { q: 'Claude Code bepulmi?', a: "Claude Code Anthropic obunasi yoki API krediti orqali ishlaydi. Foydalanish hajmiga qarab to'lov olinadi." },
+      { q: 'Claude Code bepulmi?', a: "Bepul claude.ai rejasi Claude Code'ni o'z ichiga olmaydi. Pro, Max, Ultra, Team, Enterprise yoki Console hisobi kerak; Amazon Bedrock kabi uchinchi tomon API provayderlari orqali ham ishlatish mumkin." },
       { q: 'Claude Code o\'zbek tilini tushunadimi?', a: "Ha, Claude o'zbek tilidagi ko'rsatmalarni yaxshi tushunadi va o'zbekcha javob bera oladi." },
     ],
     related: [
       { label: 'Cursor AI qo\'llanmasi', href: '/blog/cursor-ai-qollanma' },
       { label: 'AI Code Playground', href: '/playground' },
+      { label: "Eng yaxshi AI dasturlash vositalari", href: '/blog/eng-yaxshi-ai-dasturlash-vositalari' },
+      { label: "AI agent nima va qanday quriladi?", href: '/blog/ai-agent-nima-qanday-quriladi' },
+      { label: "AI va Agentlar kurslari", href: '/courses/category/ai' },
     ],
   },
 
@@ -211,8 +219,8 @@ export const BLOG_ARTICLES: BlogArticle[] = [
   {
     slug: 'eng-yaxshi-ai-dasturlash-vositalari',
     title: 'Eng yaxshi AI dasturlash vositalari (2026)',
-    description:
-      "2026-yilda dasturchilar uchun eng yaxshi AI vositalari: Claude Code, Cursor, GitHub Copilot va boshqalar. Taqqoslash va tanlash bo'yicha o'zbekcha qo'llanma.",
+    seoTitle: "Eng yaxshi AI dasturlash vositalari (2026)",
+    description: "Claude Code, Cursor va GitHub Copilot taqqoslanadi: har biri qayerda ishlaydi, nimada kuchli va qaysi vazifaga qaysi birini tanlash kerakligi haqida.",
     keywords: [
       'eng yaxshi ai dasturlash vositalari', 'ai dasturlash vositalari',
       'github copilot', 'claude code', 'cursor', 'ai coding tools o\'zbek',
@@ -221,6 +229,9 @@ export const BLOG_ARTICLES: BlogArticle[] = [
     category: 'ai',
     date: '2026-06-28',
     readMinutes: 8,
+    updated: '2026-12-23',
+    answer:
+      "Eng yaxshi AI dasturlash vositasi vazifaga bog'liq: terminalda ishlash va avtomatlashtirish uchun Claude Code, AI o'rnatilgan vizual muharrir uchun Cursor, mavjud muharrirda kod yozayotganda takliflar olish uchun GitHub Copilot mos keladi. Avval dasturlash asoslarini o'rganing, keyin bu vositalardan tezlashtiruvchi sifatida foydalaning.",
     excerpt:
       "AI vositalari dasturchi ishini tubdan o'zgartirdi. 2026-yilning eng kuchli vositalarini taqqoslaymiz.",
     blocks: [
@@ -238,25 +249,26 @@ export const BLOG_ARTICLES: BlogArticle[] = [
         "Oddiy avtotugallash — GitHub Copilot",
         "Tez prototip (vibe coding) — Cursor yoki Claude Code",
       ] },
-      { type: 'h2', text: 'Muhim eslatma' },
-      { type: 'p', text: "AI vositalari kuchli, lekin ular dasturlash asoslarini bilishni o'rnini bosmaydi. Avval o'zingiz tushunib, keyin AI'ni tezlashtiruvchi vosita sifatida ishlating. Eng yaxshi natija — bilim va AI'ning birikuvi." },
+      { type: 'h2', text: "AI vositalari dasturlash asoslarining o'rnini bosadimi?" },
+      { type: 'p', text: "AI vositalari kuchli, lekin ular dasturlash asoslarini bilishning o'rnini bosmaydi. Avval o'zingiz tushunib, keyin AI'ni tezlashtiruvchi vosita sifatida ishlating. Eng yaxshi natija — bilim va AI'ning birikuvi." },
       { type: 'cta', text: "Bu vositalar bilan ishlashni amaliy o'rganing — AI va Agentlar kurslari o'zbek tilida", href: '/courses/category/ai', label: 'AI kurslari' },
     ],
     faq: [
       { q: 'AI dasturchilarni ishsiz qoldiradimi?', a: "Yo'q. AI rutina ishlarni tezlashtiradi, lekin masalani tushunish, arxitektura va qaror qabul qilish baribir insondan talab qilinadi. AI'dan foydalana oladigan dasturchilar afzal." },
-      { q: 'Bu vositalardan birini bepul sinab ko\'rsam bo\'ladimi?', a: "Ha, ularning ko'pchiligida bepul reja yoki sinov muddati mavjud." },
+      { q: 'Bu vositalardan birini bepul sinab ko\'rsam bo\'ladimi?', a: "GitHub Copilot'ning cheklangan bepul rejasi bor. Claude Code esa bepul claude.ai rejasiga kirmaydi. Shartlar o'zgarib turadi, rasmiy saytdan tekshiring." },
     ],
     related: [
       { label: 'Claude Code qo\'llanmasi', href: '/blog/claude-code-nima-qollanma' },
       { label: 'Cursor AI qo\'llanmasi', href: '/blog/cursor-ai-qollanma' },
+      { label: "Prompt engineering asoslari", href: '/blog/prompt-engineering-asoslari' },
+      { label: "AI va Agentlar kurslari", href: '/courses/category/ai' },
     ],
   },
   {
     slug: 'chatgpt-nima-qanday-foydalanish',
-    title: 'ChatGPT\'dan qanday to\'g\'ri foydalanish kerak? | To\'liq qo\'llanma',
-    seoTitle: "ChatGPT'dan qanday foydalanish: qo'llanma",
-    description:
-      "Siz ChatGPT\'dan to'g'ri foydalanyapsizmi? Ushbu o'quv qo'llanmada AI'ni ishda, o'qish va dasturlashda 10 barobar samarali ishlatish sirlarini o'rganasiz.",
+    title: "ChatGPT'dan foydalanish: qanday boshlash va to'g'ri so'rash kerak?",
+    seoTitle: "ChatGPT'dan foydalanish: qoidalar va qo'llanma",
+    description: "ChatGPT'dan foydalanish qo'llanmasi: saytga kirish, savol (prompt) yozish, o'qish va dasturlashda qo'llash qoidalari hamda javobni tekshirish.",
     keywords: [
       'chatgpt', 'chatgpt nima', 'chatgpt qanday ishlatiladi', 'chatgpt o\'zbekcha',
       'chatgpt o\'zbek tilida', 'chat gpt', 'openai', 'ai chat', 'suniy intellekt chat',
@@ -264,16 +276,18 @@ export const BLOG_ARTICLES: BlogArticle[] = [
     category: 'ai',
     date: '2026-07-04',
     readMinutes: 7,
-    excerpt:
-      "ChatGPT — dunyodagi eng mashhur AI yordamchi. Uni o'qish, ish va dasturlashda qanday samarali ishlatishni o'rganamiz.",
+    updated: '2026-12-23',
+    answer:
+      "ChatGPT'dan foydalanish uchun chatgpt.com saytini yoki mobil ilovasini oching va savolingizni oddiy tilda yozing. Yaxshiroq javob olish uchun maqsadingiz, kontekst va kerakli formatni ayting, javob yoqmasa uni aniqlashtirib qayta so'rang. ChatGPT ba'zan ishonchli ohangda xato qilishi ham mumkin, shuning uchun muhim faktlarni har doim ishonchli manbadan tekshiring.",
+    excerpt: "ChatGPT — OpenAI'ning AI yordamchisi. Uni o'qish, ish va dasturlashda qanday samarali ishlatishni o'rganamiz.",
     blocks: [
       { type: 'p', text: "ChatGPT — OpenAI kompaniyasi yaratgan sun'iy intellekt asosidagi suhbat yordamchisi. U savollarga javob beradi, matn yozadi, kod tushuntiradi, tarjima qiladi va deyarli har qanday intellektual vazifada ko'maklashadi. Eng muhimi — u o'zbek tilini ham tushunadi." },
       { type: 'h2', text: 'ChatGPT qanday ishlaydi?' },
       { type: 'p', text: "ChatGPT — katta til modeli (LLM). U internetdagi milliardlab matnlardan o'rganib, savolingizga eng mos javobni so'zma-so'z bashorat qilib quradi. Bu shuni anglatadiki, u \"bilim bazasi\" emas — ba'zan ishonchli ohangda xato ma'lumot ham berishi mumkin. Shuning uchun muhim faktlarni doim tekshiring." },
-      { type: 'h2', text: "Qanday boshlash mumkin?" },
+      { type: 'h2', text: "ChatGPT'dan foydalanishni qanday boshlash mumkin?" },
       { type: 'ul', items: [
-        "chat.openai.com saytiga kiring yoki mobil ilovasini yuklab oling",
-        "Bepul hisob oching — asosiy imkoniyatlar bepul rejada ham bor",
+        "chatgpt.com saytiga kiring yoki mobil ilovasini yuklab oling",
+        "Oddiy suhbatni hisobsiz ham boshlash mumkin (ba'zi hududlarda kirish so'raladi); suhbat tarixi saqlanishi uchun hisob oching",
         "Savolingizni oddiy tilda, xuddi insonga yozgandek yozing",
         "Javob yoqmasa — aniqlashtiring: \"qisqartir\", \"misol bilan tushuntir\"",
       ] },
@@ -281,12 +295,19 @@ export const BLOG_ARTICLES: BlogArticle[] = [
       { type: 'p', text: "ChatGPT — 24/7 ishlaydigan shaxsiy repetitor. Tushunmagan mavzuni \"menga 12 yoshli bolaga tushuntirgandek tushuntir\" deb so'rang. Mavzu bo'yicha test savollari tuzdiring, insho rejasini oling yoki ingliz tilida suhbat mashqi qiling. Lekin tayyor javobni ko'chirish o'rniga tushunish uchun ishlating — aks holda o'zingizga zarar qilasiz." },
       { type: 'h2', text: 'Dasturlashda ChatGPT' },
       { type: 'p', text: "Dasturchilar ChatGPT'dan kod tushuntirish, xato (bug) topish, kichik funksiyalar yozish va yangi texnologiyani tez o'rganish uchun foydalanadi. Jiddiy loyihalar uchun esa Claude Code va Cursor kabi maxsus AI dasturlash vositalari samaraliroq — ular butun loyihangizni ko'ra oladi." },
-      { type: 'h2', text: 'Yaxshi savol berish sirlari' },
+      { type: 'h2', text: "ChatGPT'ga savol (prompt) qanday yoziladi?" },
       { type: 'ul', items: [
         "Kontekst bering: kim ekaningiz va maqsadingizni ayting",
         "Formatni belgilang: \"jadval qilib ber\", \"5 banddan oshmasin\"",
         "Rol bering: \"sen tajribali matematika o'qituvchisisan\"",
         "Bosqichma-bosqich so'rang — bitta ulkan savoldan ko'ra kichik savollar zanjiri yaxshiroq",
+      ] },
+      { type: 'h2', text: "ChatGPT'dan foydalanishning qanday qoidalari bor?" },
+      { type: 'ul', items: [
+        "Muhim faktlar, sanalar va iqtiboslarni ishonchli manbadan tekshiring — javob ishonchli ohangda bo'lsa ham xato bo'lishi mumkin",
+        "Birinchi javobni yakuniy deb emas, qoralama deb qabul qiling",
+        "O'qishda tayyor javobni ko'chirmang — mavzuni tushunish uchun so'rang",
+        "Savolga kontekst va kerakli formatni qo'shing",
       ] },
       { type: 'cta', text: "Jamoangizni ChatGPT, Claude va Gemini bilan samarali ishlashga o'rgatamiz — kompaniyalar uchun korporativ AI trening", href: '/xizmatlar/korporativ-ai-trening', label: 'Korporativ AI trening' },
     ],
@@ -298,14 +319,16 @@ export const BLOG_ARTICLES: BlogArticle[] = [
     related: [
       { label: 'Prompt engineering asoslari', href: '/blog/prompt-engineering-asoslari' },
       { label: 'Eng yaxshi AI dasturlash vositalari', href: '/blog/eng-yaxshi-ai-dasturlash-vositalari' },
+      { label: "Sun'iy intellekt nima?", href: '/blog/suniy-intellekt-nima' },
+      { label: "AI va Agentlar kurslari", href: '/courses/category/ai' },
     ],
   },
 
   {
     slug: 'suniy-intellekt-nima',
     title: "Sun'iy intellekt nima? Oddiy tilda tushuntiramiz",
-    description:
-      "Sun'iy intellekt (AI) nima, qanday ishlaydi va hayotimizni qanday o'zgartirmoqda. Machine learning, neyron tarmoqlar va AI kasblari haqida o'zbek tilida.",
+    seoTitle: "Sun'iy intellekt nima? Oddiy tilda tushuntirish",
+    description: "Sun'iy intellekt nima: oddiy misollar, machine learning va neyron tarmoqlar qanday ishlaydi, AI nimalarga qodir va o'rganishni nimadan boshlash.",
     keywords: [
       'sun\'iy intellekt', 'sun\'iy intellekt nima', 'ai nima', 'suniy intellekt',
       'machine learning nima', 'neyron tarmoq', 'ai o\'rganish', 'sun\'iy intellekt o\'zbek tilida',
@@ -314,14 +337,17 @@ export const BLOG_ARTICLES: BlogArticle[] = [
     category: 'ai',
     date: '2026-07-04',
     readMinutes: 8,
+    updated: '2026-12-23',
+    answer:
+      "Sun'iy intellekt (AI) — kompyuterning odatda inson aqli talab qiladigan vazifalarni bajarish qobiliyati: tushunish, o'rganish, xulosa chiqarish va qaror qabul qilish. Zamonaviy AI asosan mashinaviy o'rganishga tayanadi: qoidalar qo'lda yozilmaydi, model ko'p misollardan qonuniyatlarni o'zi topadi. ChatGPT, Claude va Gemini ham shunday neyron tarmoqlarga asoslangan.",
     excerpt:
       "AI atrofimizda: telefon kamerasidan tortib ChatGPT'gacha. Sun'iy intellekt aslida nima ekanini oddiy tilda tushuntiramiz.",
     blocks: [
       { type: 'p', text: "Sun'iy intellekt (AI — Artificial Intelligence) — kompyuterlarning inson aqli talab qiladigan vazifalarni bajarish qobiliyati: tushunish, o'rganish, xulosa chiqarish va qaror qabul qilish. Siz undan har kuni foydalanasiz — telefon kamerasi yuzni taniganda, YouTube video tavsiya qilganda, navigator eng qisqa yo'lni topganda." },
-      { type: 'h2', text: "Machine Learning — AI'ning yuragi" },
+      { type: 'h2', text: "Machine learning nima va u qanday ishlaydi?" },
       { type: 'p', text: "Zamonaviy AI'ning asosida mashinaviy o'rganish (machine learning) yotadi. An'anaviy dasturda dasturchi qoidalarni qo'lda yozadi. Machine learning'da esa kompyuterga minglab misollar ko'rsatiladi va u qonuniyatlarni o'zi topadi. Masalan, millionlab mushuk rasmini ko'rgan model yangi rasmda mushukni o'zi taniydi." },
       { type: 'h2', text: 'Neyron tarmoqlar va chuqur o\'rganish' },
-      { type: 'p', text: "Neyron tarmoqlar — inson miyasidagi neyronlardan ilhomlangan matematik tuzilmalar. Ko'p qatlamli neyron tarmoqlar bilan ishlash chuqur o'rganish (deep learning) deb ataladi. ChatGPT, Claude va Gemini kabi zamonaviy AI'lar — trilliondan ortiq parametrga ega ulkan neyron tarmoqlardir." },
+      { type: 'p', text: "Neyron tarmoqlar — inson miyasidagi neyronlardan ilhomlangan matematik tuzilmalar. Ko'p qatlamli neyron tarmoqlar bilan ishlash chuqur o'rganish (deep learning) deb ataladi. ChatGPT, Claude va Gemini kabi zamonaviy AI'lar — ulkan neyron tarmoqlarga asoslangan." },
       { type: 'h2', text: "AI hozir nimalarga qodir?" },
       { type: 'ul', items: [
         "Matn: maqola yozish, tarjima, xulosa chiqarish (ChatGPT, Claude)",
@@ -343,14 +369,16 @@ export const BLOG_ARTICLES: BlogArticle[] = [
     related: [
       { label: 'ChatGPT qo\'llanmasi', href: '/blog/chatgpt-nima-qanday-foydalanish' },
       { label: 'Eng yaxshi AI dasturlash vositalari', href: '/blog/eng-yaxshi-ai-dasturlash-vositalari' },
+      { label: "Python o'rganish yo'l xaritasi", href: '/blog/python-organish-yol-xaritasi' },
+      { label: "AI va Agentlar kurslari", href: '/courses/category/ai' },
     ],
   },
 
   {
     slug: 'python-organish-yol-xaritasi',
     title: "Python o'rganish: noldan boshlovchilar uchun yo'l xaritasi",
-    description:
-      "Python dasturlash tilini noldan o'rganish bo'yicha to'liq yo'l xaritasi: nimadan boshlash, qancha vaqt ketadi va qanday loyihalar qilish kerak. O'zbek tilida.",
+    seoTitle: "Python o'rganish yo'l xaritasi: noldan boshlash",
+    description: "Python o'rganish yo'l xaritasi: asoslar (1–2 oy), chuqurlashish (2–3 oy), yo'nalish tanlash, mashq loyihalari va AI yordamida o'rganish usuli.",
     keywords: [
       'python o\'rganish', 'python darslari', 'python o\'zbek tilida', 'python kurslari',
       'python noldan', 'python dasturlash', 'python yo\'l xaritasi', 'python nima uchun kerak',
@@ -358,6 +386,9 @@ export const BLOG_ARTICLES: BlogArticle[] = [
     category: 'ai',
     date: '2026-07-04',
     readMinutes: 9,
+    updated: '2026-12-23',
+    answer:
+      "Python o'rganishni asoslardan boshlang: o'zgaruvchilar, ma'lumot turlari, shartlar, sikllar va funksiyalar (1–2 oy). Keyin OOP, fayllar, xatolarni boshqarish va kutubxonalarni o'rganib, birinchi loyihangizni qiling (2–3 oy). So'ng qiziqishingizga qarab yo'nalish tanlang: AI va data science, backend, avtomatlashtirish yoki Telegram botlar.",
     excerpt:
       "Python — dunyodagi eng mashhur va o'rganish eng oson dasturlash tili. Noldan professional darajagacha yo'l xaritasi.",
     blocks: [
@@ -381,7 +412,7 @@ export const BLOG_ARTICLES: BlogArticle[] = [
         "Avtomatlashtirish — skriptlar, veb-scraping, bot yaratish",
         "Telegram botlar — O'zbekistonda talab katta yo'nalish",
       ] },
-      { type: 'h2', text: "AI vositalari bilan tezroq o'rganing" },
+      { type: 'h2', text: "Python'ni AI yordamida qanday tezroq o'rganish mumkin?" },
       { type: 'p', text: "Kod yozayotganda tushunmagan qatorni ChatGPT yoki Claude'dan so'rang: \"bu kod nima qilyapti, qatorma-qator tushuntir\". Xato chiqsa, xato matnini AI'ga ko'rsating. Bu usul o'rganish tezligini sezilarli oshiradi — lekin kodni avval o'zingiz yozib ko'ring, keyin AI'dan tekshirtiring." },
       { type: 'cta', text: "Python va AI'ni o'zbek tilida amaliy o'rganing", href: '/courses', label: 'Kurslarni ko\'rish' },
     ],
@@ -393,6 +424,8 @@ export const BLOG_ARTICLES: BlogArticle[] = [
     related: [
       { label: 'Dasturlashni qayerdan boshlash', href: '/blog/dasturlashni-qayerdan-boshlash' },
       { label: 'Qaysi dasturlash tilini o\'rganish kerak', href: '/blog/qaysi-dasturlash-tilini-organish' },
+      { label: "Sun'iy intellekt nima?", href: '/blog/suniy-intellekt-nima' },
+      { label: "Telegram bot kurslari", href: '/courses/category/telegram' },
     ],
   },
 

@@ -135,7 +135,7 @@ export default async function ArticlePage(
             {article.title}
           </h1>
           <p className="text-base-content/60 text-base sm:text-lg leading-relaxed mb-4">
-            {article.excerpt}
+            {article.answer ?? article.excerpt}
           </p>
           <div className="flex items-center gap-3 text-xs text-base-content/45 font-medium">
             <time dateTime={article.date}>{formattedDate}</time>

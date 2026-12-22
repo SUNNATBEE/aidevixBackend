@@ -112,7 +112,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { url: `${BASE}/xizmatlar`, lastModified: servicesUpdated, changeFrequency: 'monthly' as const, priority: 0.8 },
     ...SERVICES.map((s) => ({
       url: `${BASE}/xizmatlar/${s.slug}`,
-      lastModified: servicesUpdated,
+      lastModified: s.updated ? new Date(s.updated) : servicesUpdated,
       changeFrequency: 'monthly' as const,
       priority: 0.8,
     })),

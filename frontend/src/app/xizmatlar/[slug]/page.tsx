@@ -73,7 +73,7 @@ export default async function ServicePage(
     mainEntityOfPage: {
       '@type': 'WebPage',
       '@id': url,
-      dateModified: SERVICES_UPDATED,
+      dateModified: service.updated ?? SERVICES_UPDATED,
       author: { '@id': 'https://sunnatbekyusupov.uz/#person' },
       publisher: { '@id': `${BASE}/#organization` },
     },
@@ -121,6 +121,11 @@ export default async function ServicePage(
             {service.title}
           </h1>
           <p className="text-base-content/70 text-base sm:text-lg leading-relaxed">{service.intro}</p>
+          {service.updated && (
+            <p className="mt-4 text-xs text-base-content/45 font-medium">
+              Yangilangan: <time dateTime={service.updated}>{new Date(service.updated).toLocaleDateString('uz-UZ', { year: 'numeric', month: 'long', day: 'numeric' })}</time>
+            </p>
+          )}
         </header>
 
         <div className="space-y-5 text-base-content/80 leading-relaxed text-[15px] sm:text-base">
