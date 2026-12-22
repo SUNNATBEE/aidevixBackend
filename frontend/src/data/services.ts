@@ -8,6 +8,7 @@ import type { ArticleBlock } from './blogArticles';
 export type ServiceMeta = {
   slug: string;
   title: string; // <h1> + meta title (brandsiz — template "| Aidevix" qo'shadi)
+  seoTitle: string; // qisqa meta title (≤60 belgi, brand bilan)
   shortTitle: string; // hub kartochkasi va footer uchun
   description: string; // meta description (~150 belgi)
   keywords: string[];
@@ -16,6 +17,7 @@ export type ServiceMeta = {
   blocks: ArticleBlock[];
   faq: { q: string; a: string }[];
   related: { label: string; href: string }[];
+  updated?: string; // ISO; faqat shu sahifa o'zgarganda
 };
 
 export const SERVICES_UPDATED = '2026-11-03';
@@ -24,9 +26,10 @@ export const SERVICES: ServiceMeta[] = [
   {
     slug: 'ai-integratsiya',
     title: "O'zbekistonda biznes uchun AI integratsiya va sun'iy intellektni joriy qilish",
+    seoTitle: "Biznes uchun AI integratsiya O'zbekistonda",
     shortTitle: 'AI integratsiya',
     description:
-      "Aidevix — O'zbekistonda biznesga sun'iy intellektni joriy qiladi: ChatGPT, Claude, Gemini modellarini CRM, sayt, Telegram bot va ichki tizimlarga integratsiya. Pilotdan production'gacha.",
+      "Aidevix — O'zbekistonda biznesga sun'iy intellektni joriy qiladi: ChatGPT, Claude va Gemini'ni CRM, sayt, Telegram bot va ichki tizimlarga ulaymiz.",
     keywords: [
       "AI integratsiya O'zbekiston", "sun'iy intellektni joriy qilish", 'AI joriy qilish biznes',
       'ChatGPT integratsiya', 'Claude API integratsiya', 'AI konsalting Toshkent',
@@ -77,6 +80,7 @@ export const SERVICES: ServiceMeta[] = [
   {
     slug: 'avtomatlashtirish',
     title: "Biznes jarayonlarini AI bilan avtomatlashtirish — O'zbekiston",
+    seoTitle: "Biznesni AI bilan avtomatlashtirish",
     shortTitle: 'AI avtomatlashtirish',
     description:
       "Savdo, mijozlar xizmati, hujjatlar va hisobotlarni sun'iy intellekt bilan avtomatlashtirish. Aidevix — O'zbekistonda LLM asosidagi biznes avtomatlashtirish xizmatlari.",
@@ -120,22 +124,22 @@ export const SERVICES: ServiceMeta[] = [
   },
   {
     slug: 'ai-agent',
-    title: "AI agentlar yaratish — O'zbekiston biznesi uchun avtonom AI yordamchilar",
+    title: "AI agent yaratish — O'zbekiston biznesi uchun avtonom AI yordamchilar",
+    seoTitle: "AI agent yaratish: biznes uchun xizmat",
     shortTitle: 'AI agentlar',
-    description:
-      "Aidevix O'zbekistonda AI agentlar quradi: tool calling, kompaniya ma'lumotlari ustida RAG, ko'p bosqichli jarayonlar. Savdo, qo'llab-quvvatlash va ichki agentlar — o'zbek va rus tilida.",
+    description: "AI agent yaratish xizmati: savdo, qo'llab-quvvatlash, hujjat va ichki agentlar, ishlash muddati va xavfsizlik chegaralari. O'zbek va rus tilida.",
     keywords: [
       "AI agent yaratish O'zbekiston", 'AI agent qurish', 'AI agentlar', 'avtonom AI agent',
       'AI agent Telegram', 'RAG yordamchi', 'tool calling', 'agentic AI O\'zbekiston',
       'AI agent ishlab chiqish Toshkent', 'LLM agent',
     ],
+    updated: '2026-12-23',
     serviceType: 'AI agent development',
-    intro:
-      "Aidevix O'zbekiston kompaniyalari uchun AI agentlar yaratadi — bu oddiy chatbot emas, balki maqsadni tushunib, kerakli vositalarni (CRM, baza, API) o'zi chaqirib, ko'p bosqichli vazifani oxirigacha bajaradigan avtonom AI yordamchi. O'zbek, rus va ingliz tillarida.",
+    intro: "AI agent yaratish — LLM asosida maqsadni tushunib, kerakli vositalarni (CRM, baza, API) o'zi chaqiradigan va ko'p bosqichli vazifani bajaradigan dastur qurish. Aidevix bunday agentlarni O'zbekiston kompaniyalari uchun o'zbek, rus va ingliz tillarida yaratadi. Ish vazifa chegarasini belgilash va kichik pilotdan boshlanadi.",
     blocks: [
       { type: 'h2', text: 'AI agent nima?' },
       { type: 'p', text: "AI agent — LLM (Claude, GPT, Gemini) atrofida qurilgan dastur bo'lib, u savolga javob berish bilan cheklanmaydi: vazifani qismlarga bo'ladi, kerakli vositalarni (tool calling) ishlatadi — bazadan ma'lumot oladi, API chaqiradi, hujjat tuzadi — natijani tekshiradi va keyingi qadamga o'tadi. Masalan, «shu mijozga o'tgan oy uchun hisob-faktura tuzib, Telegramga yubor» buyrug'ini agent boshidan oxirigacha o'zi bajaradi." },
-      { type: 'h2', text: 'Qanday agentlar quramiz?' },
+      { type: 'h2', text: "Qanday AI agentlar quramiz?" },
       { type: 'ul', items: [
         "Savdo agenti — mijoz bilan suhbatlashadi, ehtiyojni aniqlaydi, narx taklif qiladi, CRM'ga lead yozadi va menejerga uzatadi",
         "Qo'llab-quvvatlash agenti — kompaniya bilimlar bazasi (RAG) asosida javob beradi, buyurtma holatini tekshiradi, muammoni tiket sifatida ro'yxatga oladi",
@@ -143,9 +147,9 @@ export const SERVICES: ServiceMeta[] = [
         "Hujjat agenti — shartnoma va invoyslarni o'qiydi, maydonlarni ajratadi, tekshiradi va 1C/CRM'ga kiritadi",
         "Dasturchi agentlar — Claude Code va shunga o'xshash vositalar bilan kod yozish, test va deploy jarayonlarini avtomatlashtirish",
       ] },
-      { type: 'h2', text: 'Arxitektura va xavfsizlik' },
+      { type: 'h2', text: "AI agent xavfsizligi qanday ta'minlanadi?" },
       { type: 'p', text: "Agentlar ishonchli bo'lishi uchun biz aniq chegaralar qo'yamiz: har bir vosita (tool) uchun ruxsatlar ro'yxati, xavfli amallar oldidan odam tasdig'i, barcha qadamlar logi, xarajat limitlari va prompt injection'ga qarshi himoya. Kompaniya ma'lumotlari ustida RAG — gibrid qidiruv (kalit so'z + vektor) va reranking bilan — gallyutsinatsiyani sezilarli kamaytiradi. Har agent ishga tushishdan oldin eval (sinov to'plami) orqali tekshiriladi." },
-      { type: 'h2', text: 'Nima uchun aynan hozir?' },
+      { type: 'h2', text: "Nima uchun AI agentni aynan hozir sinash kerak?" },
       { type: 'p', text: "O'zbekistonda agentic AI endi ommalashmoqda: yirik kompaniyalar AI agentlarni mijozlar xizmati va savdoda sinab ko'rmoqda, o'rta va kichik biznes uchun esa bu texnologiya endigina qulay narxda ochildi. Biz uni kichik, o'lchanadigan pilotdan boshlashni tavsiya qilamiz — natija raqamda ko'ringach kengaytiriladi." },
       { type: 'cta', text: "Biznesingiz uchun qanday AI agent kerakligini birga loyihalaymiz", href: 'https://t.me/aidevix', label: 'Agent haqida gaplashish' },
     ],
@@ -160,14 +164,16 @@ export const SERVICES: ServiceMeta[] = [
       { label: 'AI agent nima va qanday quriladi? (maqola)', href: '/blog/ai-agent-nima-qanday-quriladi' },
       { label: 'AI va Agentlar kurslari', href: '/courses/category/ai' },
       { label: 'AI integratsiya xizmati', href: '/xizmatlar/ai-integratsiya' },
+      { label: 'Claude Code qo\'llanmasi', href: '/blog/claude-code-nima-qollanma' },
     ],
   },
   {
     slug: 'korporativ-ai-trening',
     title: "Korporativ AI trening va sun'iy intellekt darslari — O'zbekiston",
+    seoTitle: "Korporativ AI trening O'zbekistonda",
     shortTitle: 'AI trening va darslar',
     description:
-      "Jamoangizni AI bilan ishlashga o'rgatamiz: prompt engineering, ChatGPT/Claude, Claude Code va Cursor, AI agentlar. Korporativ treninglar va Aidevix onlayn kurslari — o'zbek tilida.",
+      "Jamoangizni AI bilan ishlashga o'rgatamiz: prompt engineering, ChatGPT/Claude, Claude Code va Cursor, AI agentlar. Korporativ treninglar o'zbek tilida.",
     keywords: [
       "AI trening O'zbekiston", 'korporativ AI trening', "sun'iy intellekt kurslari", 'AI dars berish',
       "AI o'qituvchi O'zbekiston", 'prompt engineering kursi', 'ChatGPT kursi o\'zbek tilida',

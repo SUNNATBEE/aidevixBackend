@@ -3,12 +3,13 @@ import HomeClient from '@/components/home/HomeClient';
 import { SSR_API_BASE_URL } from '@/utils/constants';
 import { safeJsonLd } from '@/utils/jsonLd';
 import AiServicesStrip from '@/components/home/AiServicesStrip';
+import HomeFaq from '@/components/home/HomeFaq';
 
 // Professional Metadata for SEO
 export const metadata: Metadata = {
   // ≤60 belgi — SERP'da kesilmaydi. Root segment: template qo'llanmaydi, brend qo'lda.
-  title: 'Dasturlash kurslari o\'zbek tilida — onlayn IT ta\'lim | Aidevix',
-  description: 'O\'zbek tilidagi onlayn dasturlash kurslari: Frontend, Backend va AI (Claude Code, Cursor). Noldan professional darajagacha — amaliy loyihalar bilan.',
+  title: 'Dasturlash va AI kurslari o\'zbek tilida | Aidevix',
+  description: 'O\'zbek tilidagi onlayn dasturlash va AI kurslari: Frontend, Backend, Claude Code, Cursor. Biznes uchun AI integratsiya, avtomatlashtirish va AI agentlar.',
   keywords: ['onlayn dasturlash kurslari', 'dasturlash kurslari', 'frontend kurslari', 'it kurslari', 'dasturlashni o\'rganish', 'o\'zbek tilida dasturlash', 'AI integratsiya', 'sun\'iy intellektni joriy qilish', 'AI agent yaratish', 'AI kompaniya Toshkent'],
   alternates: {
     canonical: 'https://aidevix.uz',
@@ -22,9 +23,15 @@ export const metadata: Metadata = {
     url: 'https://aidevix.uz',
     siteName: 'Aidevix',
     locale: 'uz_UZ',
-    title: 'Dasturlash kurslari — Onlayn Frontend va IT kurslari',
-    description: 'Aidevix orqali eng yaxshi onlayn dasturlash kurslari yordamida o\'rganing.',
+    title: 'Aidevix — o\'zbek tilida dasturlash va AI kurslari',
+    description: 'Dasturlash va AI bo\'yicha onlayn kurslar hamda biznes uchun AI xizmatlari. Toshkent.',
     images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'Aidevix' }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Aidevix — o\'zbek tilida dasturlash va AI kurslari',
+    description: 'Dasturlash va AI bo\'yicha onlayn kurslar hamda biznes uchun AI xizmatlari. Toshkent.',
+    images: ['/og-image.png'],
   },
 };
 
@@ -111,6 +118,7 @@ export default async function HomePage() {
         initialStats={initialStats}
       />
       <AiServicesStrip />
+      <HomeFaq />
     </>
   );
 }

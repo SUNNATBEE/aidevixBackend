@@ -11,7 +11,8 @@ export type CaseSection = {
 
 export type CaseStudy = {
   slug: string;
-  title: string; // <h1> + meta title (brandsiz)
+  title: string; // <h1>
+  seoTitle: string; // qisqa meta title (≤60 belgi, brand bilan)
   shortTitle: string;
   description: string; // meta description
   keywords: string[];
@@ -34,9 +35,10 @@ export const CASE_STUDIES: CaseStudy[] = [
   {
     slug: 'ai-coach',
     title: "Aidevix AI Coach — o'zbek tilidagi production LLM yordamchi va AI kod tahlili",
+    seoTitle: "Keys: Aidevix AI Coach",
     shortTitle: 'Aidevix AI Coach',
     description:
-      "Keys: Aidevix platformasidagi AI Coach qanday qurilgan — Claude/GPT-4o/Llama provider zanjiri, real kurs katalogiga ulangan javoblar, 18 tilda AI kod tahlili, rate-limit va prompt-injection himoyasi. Manba kodi ochiq.",
+      "Keys: Aidevix platformasidagi AI Coach qanday qurilgan — kurs katalogiga ulangan javoblar, 18 tilda kod tahlili va himoya. Manba kodi ochiq.",
     keywords: [
       'AI Coach', 'LLM yordamchi', "o'zbek tilida AI chatbot", 'AI kod tahlili', 'Claude API integratsiya',
       'OpenAI integratsiya', 'AI keys O\'zbekiston', 'Aidevix keys', 'Sunnatbek Yusupov AI loyiha',
@@ -146,9 +148,10 @@ export const CASE_STUDIES: CaseStudy[] = [
   {
     slug: 'biolife',
     title: "Biolife (IMIR-TRADE GROUP) — ichimlik suvi ishlab chiqaruvchida buyurtma, savdo, hisobot va call-center bo'limlarini AI bilan avtomatlashtirish",
+    seoTitle: "Keys: Biolife biznesini AI bilan avtomatlashtirish",
     shortTitle: "Biolife — biznes bo'limlarini AI avtomatlashtirish",
     description:
-      "Keys: O'zbekistonning yirik ichimlik suvi ishlab chiqaruvchisi Biolife (IMIR-TRADE GROUP) uchun Telegram AI buyurtma boti, CRM'ga ulangan savdo agenti, 1C/ombor asosida hisobot avtomatlashtirish va call-center qo'ng'iroqlarini matnga o'girib tahlil qilish. Claude va Gemini. Natija raqamlari e'lon qilinmagan.",
+      "Keys: Biolife (IMIR-TRADE GROUP) uchun Telegram AI buyurtma boti, CRM savdo agenti, 1C asosida hisobotlar va call-center qo'ng'iroqlari tahlili.",
     keywords: [
       'biznesda AI joriy etish', "O'zbekistonda AI integratsiya", 'Telegram AI bot buyurtma', 'CRM AI agent',
       '1C AI hisobot', 'call-center STT', 'ishlab chiqarish AI avtomatlashtirish', 'Biolife AI', 'IMIR-TRADE GROUP',

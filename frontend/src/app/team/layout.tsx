@@ -4,7 +4,7 @@ import { safeJsonLd } from '@/utils/jsonLd';
 export const metadata: Metadata = {
   title: 'Jamoa — asoschilar va dasturchilar',
   description:
-    "Aidevix jamoasi — o'zbek tilidagi AI va dasturlash o'quv platformasi hamda biznes uchun AI yechimlarini (AI Coach, AI integratsiya, AI agentlar) yaratgan dasturchilar. Founder & CEO Sunnatbek Yusupov boshchiligida.",
+    "Aidevix jamoasi: o'zbek tilidagi AI va dasturlash platformasini hamda biznes uchun AI yechimlarini yaratgan dasturchilar. Asoschi va CEO — Sunnatbek Yusupov.",
   alternates: { canonical: 'https://aidevix.uz/team' },
   openGraph: {
     type: 'profile',

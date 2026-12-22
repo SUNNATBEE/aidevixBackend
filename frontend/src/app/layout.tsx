@@ -244,7 +244,9 @@ const websiteSchema = {
     target: 'https://aidevix.uz/courses?search={search_term_string}',
     'query-input': 'required name=search_term_string',
   },
-  inLanguage: ['uz-UZ', 'ru-RU', 'en-US'],
+  // Faqat alohida URL'i bor til. ru/en hozircha localStorage orqali almashadi —
+  // /ru va /en sahifalari paydo bo'lgach qo'shiladi.
+  inLanguage: 'uz-UZ',
 };
 
 export default function RootLayout({

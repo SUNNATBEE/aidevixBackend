@@ -23,7 +23,7 @@ export async function generateMetadata(
   // (sarlavha bilan) — umumiy og-image.png o'rniga, ijtimoiy tarmoqlarda CTR uchun.
   const ogImage = `${url}/opengraph-image`;
   return {
-    title: article.title, // brandsiz — root template "| Aidevix" qo'shadi
+    title: article.seoTitle ?? article.title, // brandsiz — root template "| Aidevix" qo'shadi
     description: article.description,
     keywords: article.keywords,
     alternates: { canonical: url },
@@ -106,9 +106,10 @@ export default async function ArticlePage(
         }
       : null;
 
-  const formattedDate = new Date(article.date).toLocaleDateString('uz-UZ', {
+  const formatDate = (iso: string) => new Date(iso).toLocaleDateString('uz-UZ', {
     year: 'numeric', month: 'long', day: 'numeric',
   });
+  const formattedDate = formatDate(article.date);
 
   return (
     <div className="min-h-screen bg-base-100 text-base-content pt-24 pb-20">
@@ -134,10 +135,16 @@ export default async function ArticlePage(
             {article.title}
           </h1>
           <p className="text-base-content/60 text-base sm:text-lg leading-relaxed mb-4">
-            {article.excerpt}
+            {article.answer ?? article.excerpt}
           </p>
           <div className="flex items-center gap-3 text-xs text-base-content/45 font-medium">
             <time dateTime={article.date}>{formattedDate}</time>
+            {article.updated && article.updated !== article.date && (
+              <>
+                <span>•</span>
+                <span>Yangilangan: <time dateTime={article.updated}>{formatDate(article.updated)}</time></span>
+              </>
+            )}
             <span>•</span>
             <span>{article.readMinutes} daqiqa o&apos;qish</span>
             {article.author === 'sunnatbek' && (

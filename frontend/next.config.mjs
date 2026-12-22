@@ -1,5 +1,6 @@
 import { createRequire } from 'node:module';
 const require = createRequire(import.meta.url);
+const { HTML_LIMITED_BOT_UA_RE } = require('next/dist/shared/lib/router/utils/html-bots');
 
 /** Vercel env da ba'zida `.../api` qo‘shib yuboriladi — rewrite allaqachon `/api` qo‘shadi, shuning uchun 404. */
 const normalizeBackendOrigin = (raw) => {
@@ -26,6 +27,13 @@ const backendBaseUrl = (() => {
 const nextConfig = {
   reactStrictMode: true,
   poweredByHeader: false,
+  // Dinamik sahifalarda metadata <body> ichida stream qilinadi; JS ishlatmaydigan
+  // AI crawlerlar <title>/canonical'ni <head>da ko'rishi kerak. Bu qiymat Next.js
+  // standart ro'yxatini ALMASHTIRADI, shuning uchun standart ro'yxat ham qo'shilgan.
+  htmlLimitedBots: new RegExp(
+    `${HTML_LIMITED_BOT_UA_RE.source}|Googlebot|GPTBot|OAI-SearchBot|ChatGPT-User|ClaudeBot|Claude-User|Claude-SearchBot|anthropic-ai|PerplexityBot|Perplexity-User|DuckAssistBot|meta-externalagent|MistralAI-User|TelegramBot`,
+    'i',
+  ),
   webpack(config, { webpack }) {
     // Monaco vendors DOMPurify inside its ESM source, so an npm override alone
     // does not replace the vulnerable runtime copy (microsoft/monaco-editor#5517).

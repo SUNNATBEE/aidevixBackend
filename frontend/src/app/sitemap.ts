@@ -1,6 +1,7 @@
 import { MetadataRoute } from 'next'
 import { SSR_API_BASE_URL } from '@/utils/constants'
 import { BLOG_ARTICLES } from '@/data/blogArticles'
+import { CLI_UPDATED } from '@/data/cli'
 import { COURSE_CATEGORIES } from '@/data/courseCategories'
 import { SERVICES, SERVICES_UPDATED } from '@/data/services'
 import { CASE_STUDIES, CASES_UPDATED } from '@/data/caseStudies'
@@ -73,12 +74,19 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ? rawCourses
     : await fetchJson<Course>(`${SSR_API_BASE_URL}courses?limit=500`, 'courses');
 
-  const now = new Date();
+  // `new Date()` ishlatilmaydi: build vaqti kontent sanasi emas, Google bunday
+  // lastmod'ga ishonmay qo'yadi. Sana noma'lum bo'lsa maydon tashlab yuboriladi.
+  const latest = (dates: (string | undefined)[]): { lastModified?: Date } => {
+    const times = dates.map((d) => (d ? Date.parse(d) : NaN)).filter((t) => !Number.isNaN(t));
+    return times.length ? { lastModified: new Date(Math.max(...times)) } : {};
+  };
+  const coursesUpdated = latest(courses.map((c) => c.updatedAt));
+  const blogUpdated = latest(BLOG_ARTICLES.map((a) => a.updated || a.date));
 
   // SEO-007: slug mavjud bo'lsa slug URL, aks holda _id URL
   const courseUrls = courses.map((c) => ({
     url: `${BASE}/courses/${c.slug || c._id}`,
-    lastModified: new Date(c.updatedAt || now),
+    ...latest([c.updatedAt]),
     changeFrequency: 'weekly' as const,
     priority: 0.8,
   }));
@@ -105,7 +113,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { url: `${BASE}/xizmatlar`, lastModified: servicesUpdated, changeFrequency: 'monthly' as const, priority: 0.8 },
     ...SERVICES.map((s) => ({
       url: `${BASE}/xizmatlar/${s.slug}`,
-      lastModified: servicesUpdated,
+      lastModified: s.updated ? new Date(s.updated) : servicesUpdated,
       changeFrequency: 'monthly' as const,
       priority: 0.8,
     })),
@@ -137,15 +145,16 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     }));
 
   return [
-    { url: BASE,                  lastModified: now,                    changeFrequency: 'daily',   priority: 1   },
-    { url: `${BASE}/courses`,     lastModified: now,                    changeFrequency: 'daily',   priority: 0.9 },
-    { url: `${BASE}/leaderboard`, lastModified: now,                    changeFrequency: 'daily',   priority: 0.7 },
-    { url: `${BASE}/challenges`,  lastModified: now,                    changeFrequency: 'daily',   priority: 0.7 },
-    { url: `${BASE}/prompts`,     lastModified: now,                    changeFrequency: 'daily',   priority: 0.8 },
+    { url: BASE,                  ...coursesUpdated, changeFrequency: 'daily',   priority: 1   },
+    { url: `${BASE}/courses`,     ...coursesUpdated, changeFrequency: 'daily',   priority: 0.9 },
+    { url: `${BASE}/leaderboard`, changeFrequency: 'daily',   priority: 0.7 },
+    { url: `${BASE}/challenges`,  changeFrequency: 'daily',   priority: 0.7 },
+    { url: `${BASE}/prompts`,     changeFrequency: 'daily',   priority: 0.8 },
     { url: `${BASE}/playground`,  lastModified: STATIC_LAST_MODIFIED,   changeFrequency: 'monthly', priority: 0.6 },
     { url: `${BASE}/projects`,    lastModified: new Date('2026-07-07'), changeFrequency: 'monthly', priority: 0.6 },
     { url: `${BASE}/team`,        lastModified: FOUNDER_PAGES_UPDATED,  changeFrequency: 'monthly', priority: 0.8 },
-    { url: `${BASE}/blog`,        lastModified: now,                    changeFrequency: 'weekly',  priority: 0.5 },
+    { url: `${BASE}/blog`,        ...blogUpdated, changeFrequency: 'weekly',  priority: 0.5 },
+    { url: `${BASE}/cli`,         lastModified: new Date(CLI_UPDATED), changeFrequency: 'monthly', priority: 0.7 },
     ...serviceUrls,
     ...caseUrls,
     ...categoryUrls,

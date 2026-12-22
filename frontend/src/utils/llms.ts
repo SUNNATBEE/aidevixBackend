@@ -98,6 +98,7 @@ const MAIN_PAGES = `## Asosiy sahifalar
 - [Reyting](${BASE}/leaderboard): o'quvchilar XP reytingi
 - [Jamoa](${BASE}/team): Aidevix asoschilari va dasturchilari
 - [Biznes uchun AI xizmatlari](${BASE}/xizmatlar): AI integratsiya, avtomatlashtirish, AI agentlar, korporativ trening
+- [Aidevix CLI](${BASE}/cli): terminaldagi AI CLI agentlarini bitta menyudan o'rnatib ishga tushiradigan ochiq kodli (MIT) vosita; manba kodi https://github.com/SunnatbekYusupovTech/sunnatbeeCLI
 - [Keyslar](${BASE}/keyslar): Aidevix qurgan production AI tizimlar — muammo, yechim, cheklovlar, manba kodi`;
 
 const categoriesSection = () =>
@@ -144,7 +145,7 @@ function articleMarkdown(a: BlogArticle): string {
   const faq = a.faq?.length
     ? `\n\n### Ko'p beriladigan savollar\n\n${a.faq.map((f) => `**${f.q}**\n${f.a}`).join('\n\n')}`
     : '';
-  return `## ${a.title}\n\nURL: ${BASE}/blog/${a.slug}\nYangilangan: ${a.updated || a.date}\n\n${body}${faq}`;
+  return `## ${a.title}\n\nURL: ${BASE}/blog/${a.slug}\nYangilangan: ${a.updated || a.date}\n\n${a.answer ? `${a.answer}\n\n` : ''}${body}${faq}`;
 }
 
 export async function buildLlmsFullTxt(): Promise<string> {

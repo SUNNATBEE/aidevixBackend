@@ -107,13 +107,14 @@ export default function HomeClient({
   const [continueLearning, setContinueLearning] = useState<any>(null);
   // Stats are SSR'd in page.tsx (faster LCP, no client fetch hop). Fallback to
   // client fetch only when the SSR call failed (initialStats === null).
+  // Real qiymat bo'lmasa 0 — blok ko'rsatilmaydi (to'qima raqamlar chiqarilmaydi).
   const [homeStats, setHomeStats] = useState<any>(() => {
     const base = initialStats || { students: 0, videos: 0, mentors: 0, rating: 0 };
     return {
-      students: Number(base.students) || 1240,
-      videos: Number(base.videos) || 180,
-      mentors: Number(base.mentors) || 12,
-      rating: Number(base.rating) || 4.9,
+      students: Number(base.students) || 0,
+      videos: Number(base.videos) || 0,
+      mentors: Number(base.mentors) || 0,
+      rating: Number(base.rating) || 0,
       skillGrowth: base.skillGrowth || [],
       activityTelemetry: base.activityTelemetry || []
     };
@@ -191,10 +192,10 @@ export default function HomeClient({
         const json = await r.json();
         const data = json?.data || {};
         setHomeStats({
-          students: Number(data.students) || 1240,
-          videos: Number(data.videos) || 180,
-          mentors: Number(data.mentors) || 12,
-          rating: Number(data.rating) || 4.9,
+          students: Number(data.students) || 0,
+          videos: Number(data.videos) || 0,
+          mentors: Number(data.mentors) || 0,
+          rating: Number(data.rating) || 0,
           skillGrowth: data.skillGrowth || [],
           activityTelemetry: data.activityTelemetry || [],
         });
@@ -709,6 +710,10 @@ export default function HomeClient({
               <span className="font-title font-extrabold text-white">
                 {t('hero.title2')}
               </span>
+              {/* Shior sahifa nima haqida ekanini aytmaydi — H1'da mavzu ham bo'lishi kerak. */}
+              <span className="mt-4 block font-title text-base font-semibold leading-snug tracking-normal text-slate-300 sm:mt-6 sm:text-2xl">
+                {t('hero.topic')}
+              </span>
             </h1>
 
             <p
@@ -797,24 +802,24 @@ export default function HomeClient({
                     {/* Integrated Base Metrics (Mentors & Rating) */}
                     <div className={`grid grid-cols-2 gap-4 border-t ${heroBorder} pt-4 mt-2`}>
                       {/* Mentors */}
-                      <div className="flex flex-col justify-between">
+                      {homeStats.mentors > 0 && (<div className="flex flex-col justify-between">
                         <span className="text-[9px] font-mono font-bold uppercase tracking-wider text-slate-500">{t('stats.mentors')}</span>
                         <div className="mt-1 flex items-baseline gap-1 text-lg font-bold tracking-tight">
-                          <span className="font-mono font-bold text-white stat-value" data-value={String(homeStats.mentors || 5)} data-decimals="0">{homeStats.mentors || 5}</span>
+                          <span className="font-mono font-bold text-white stat-value" data-value={String(homeStats.mentors)} data-decimals="0">{homeStats.mentors}</span>
                           <span className="font-mono text-platinum-400 text-xs">+</span>
                         </div>
                         <span className="text-[9px] font-mono text-slate-600 mt-0.5">{isDark ? 'Mutaxassislar' : 'Mentors'}</span>
-                      </div>
+                      </div>)}
 
                       {/* Rating */}
-                      <div className="flex flex-col justify-between">
+                      {homeStats.rating > 0 && (<div className="flex flex-col justify-between">
                         <span className="text-[9px] font-mono font-bold uppercase tracking-wider text-slate-500">{t('stats.rating')}</span>
                         <div className="mt-1 flex items-baseline gap-1 text-lg font-bold tracking-tight text-platinum-400">
-                          <span className="font-mono font-bold stat-value" data-value={String(homeStats.rating || 4.8)} data-decimals="1">{homeStats.rating || 4.8}</span>
+                          <span className="font-mono font-bold stat-value" data-value={String(homeStats.rating)} data-decimals="1">{homeStats.rating}</span>
                           <span className="font-mono text-slate-500 text-[10px]">/ 5.0</span>
                         </div>
                         <div className="text-platinum-300/80 text-[8px] font-mono tracking-widest mt-0.5">★★★★★</div>
-                      </div>
+                      </div>)}
                     </div>
 
                     {/* Live Activity Telemetry (Contribution Map style) */}
@@ -859,13 +864,13 @@ export default function HomeClient({
                   }}
                 >
                   <div className="flex items-start justify-between">
-                    <div>
+                    {homeStats.students > 0 && (<div>
                       <span className="text-[9px] font-mono font-bold uppercase tracking-wider text-slate-500">{t('stats.students')}</span>
                       <div className="mt-1 flex items-baseline gap-0.5 text-xl font-bold tracking-tight">
-                        <span className="font-mono font-bold text-white stat-value" data-value={String(homeStats.students || 88)} data-decimals="0">{homeStats.students || 88}</span>
+                        <span className="font-mono font-bold text-white stat-value" data-value={String(homeStats.students)} data-decimals="0">{homeStats.students}</span>
                         <span className="font-mono font-bold text-platinum-400">+</span>
                       </div>
-                    </div>
+                    </div>)}
                     <span className="relative flex h-2 w-2 mt-1">
                       <span className="animate-ping absolute inline-flex h-full w-full rounded-none bg-emerald-400 opacity-75"></span>
                       <span className="relative inline-flex rounded-none h-2 w-2 bg-emerald-500"></span>
@@ -921,13 +926,13 @@ export default function HomeClient({
                     transformStyle: 'preserve-3d',
                   }}
                 >
-                  <div>
+                  {homeStats.videos > 0 && (<div>
                     <span className="text-[9px] font-mono font-bold uppercase tracking-wider text-slate-500">{t('stats.videos')}</span>
                     <div className="mt-1 flex items-baseline gap-0.5 text-xl font-bold tracking-tight">
-                      <span className={`font-mono font-bold bg-gradient-to-r ${heroCountGradient} bg-clip-text text-transparent stat-value`} data-value={String(homeStats.videos || 113)} data-decimals="0">{homeStats.videos || 113}</span>
+                      <span className={`font-mono font-bold bg-gradient-to-r ${heroCountGradient} bg-clip-text text-transparent stat-value`} data-value={String(homeStats.videos)} data-decimals="0">{homeStats.videos}</span>
                       <span className={`font-mono font-bold bg-gradient-to-r ${heroCountGradient} bg-clip-text text-transparent`}>+</span>
                     </div>
-                  </div>
+                  </div>)}
                   <div className="mt-4 flex items-center justify-between text-[9px] font-mono text-slate-400 leading-none">
                     <span>{isDark ? "Video darslar" : 'Video lessons'}</span>
                     <span className="px-1.5 py-0.5 bg-platinum-500/10 border border-platinum-500/20 text-platinum-300 text-[8px]">MP4</span>

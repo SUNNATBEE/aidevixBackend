@@ -23,7 +23,7 @@ export async function generateMetadata(
 
   const url = `${BASE}/keyslar/${cs.slug}`;
   return {
-    title: `Keys: ${cs.title}`,
+    title: cs.seoTitle,
     description: cs.description,
     keywords: cs.keywords,
     alternates: { canonical: url },

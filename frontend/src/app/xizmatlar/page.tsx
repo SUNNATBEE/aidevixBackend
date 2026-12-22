@@ -9,9 +9,9 @@ const URL_ = `${BASE}/xizmatlar`;
 // Xizmatlar hub — "O'zbekistonda AI joriy qilish / avtomatlashtirish / AI agent /
 // AI trening kim qiladi?" so'rovlari uchun markaziy sahifa. Statik (SSG).
 export const metadata: Metadata = {
-  title: "Biznes uchun AI xizmatlari — integratsiya, avtomatlashtirish, AI agentlar, trening",
+  title: "O'zbekistonda biznes uchun AI xizmatlari",
   description:
-    "Aidevix O'zbekistonda biznesga sun'iy intellektni joriy qiladi: AI integratsiya, jarayonlarni avtomatlashtirish, AI agentlar yaratish va korporativ AI treninglar. Toshkent, o'zbek/rus/ingliz.",
+    "Aidevix O'zbekistonda biznesga sun'iy intellektni joriy qiladi: AI integratsiya, jarayonlarni avtomatlashtirish, AI agentlar va korporativ treninglar. Toshkent.",
   keywords: [
     "AI xizmatlari O'zbekiston", "sun'iy intellektni joriy qilish", 'AI integratsiya', 'AI avtomatlashtirish',
     'AI agent yaratish', 'korporativ AI trening', 'AI kompaniya Toshkent', 'AI konsalting O\'zbekiston',
@@ -96,7 +96,7 @@ const PROOFS = [
     kind: 'Ochiq kod',
     name: 'Aidevix CLI',
     text: "47 ta AI dasturlash CLI'sini (Claude Code, Gemini CLI, Codex va b.) bitta buyruqdan tanlab, o'rnatib va ishga tushiradigan ochiq kodli vosita (bash/zsh, MIT).",
-    href: 'https://github.com/SUNNATBEE/sunnatbeeCLI',
+    href: '/cli',
   },
   {
     kind: 'Production web',
@@ -167,6 +167,7 @@ export default function ServicesHubPage() {
           </div>
           <div className="mt-5">
             <Link href="/keyslar" className="text-sm font-semibold text-primary hover:underline">Barcha keyslar — muammo, yechim, cheklovlar, manba kodi →</Link>
+            <a href="https://github.com/SunnatbekYusupovTech/sunnatbeeCLI" target="_blank" rel="noopener noreferrer" className="mt-2 block text-sm font-semibold text-primary hover:underline">Aidevix CLI manba kodi GitHub&apos;da →</a>
           </div>
         </section>
 
