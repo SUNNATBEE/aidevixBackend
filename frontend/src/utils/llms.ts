@@ -98,6 +98,7 @@ const MAIN_PAGES = `## Asosiy sahifalar
 - [Reyting](${BASE}/leaderboard): o'quvchilar XP reytingi
 - [Jamoa](${BASE}/team): Aidevix asoschilari va dasturchilari
 - [Biznes uchun AI xizmatlari](${BASE}/xizmatlar): AI integratsiya, avtomatlashtirish, AI agentlar, korporativ trening
+- [Aidevix CLI](${BASE}/cli): terminaldagi AI CLI agentlarini bitta menyudan o'rnatib ishga tushiradigan ochiq kodli (MIT) vosita; manba kodi https://github.com/SunnatbekYusupovTech/sunnatbeeCLI
 - [Keyslar](${BASE}/keyslar): Aidevix qurgan production AI tizimlar — muammo, yechim, cheklovlar, manba kodi`;
 
 const categoriesSection = () =>

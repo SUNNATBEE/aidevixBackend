@@ -96,7 +96,7 @@ const PROOFS = [
     kind: 'Ochiq kod',
     name: 'Aidevix CLI',
     text: "47 ta AI dasturlash CLI'sini (Claude Code, Gemini CLI, Codex va b.) bitta buyruqdan tanlab, o'rnatib va ishga tushiradigan ochiq kodli vosita (bash/zsh, MIT).",
-    href: 'https://github.com/SUNNATBEE/sunnatbeeCLI',
+    href: '/cli',
   },
   {
     kind: 'Production web',
@@ -167,6 +167,7 @@ export default function ServicesHubPage() {
           </div>
           <div className="mt-5">
             <Link href="/keyslar" className="text-sm font-semibold text-primary hover:underline">Barcha keyslar — muammo, yechim, cheklovlar, manba kodi →</Link>
+            <a href="https://github.com/SunnatbekYusupovTech/sunnatbeeCLI" target="_blank" rel="noopener noreferrer" className="mt-2 block text-sm font-semibold text-primary hover:underline">Aidevix CLI manba kodi GitHub&apos;da →</a>
           </div>
         </section>
 

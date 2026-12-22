@@ -81,6 +81,7 @@ export const BLOG_ARTICLES: BlogArticle[] = [
       { q: 'Claude Code o\'zbek tilini tushunadimi?', a: "Ha, Claude o'zbek tilidagi ko'rsatmalarni yaxshi tushunadi va o'zbekcha javob bera oladi." },
     ],
     related: [
+      { label: "Aidevix CLI: terminaldagi AI agentlar menyusi", href: '/cli' },
       { label: 'Cursor AI qo\'llanmasi', href: '/blog/cursor-ai-qollanma' },
       { label: 'AI Code Playground', href: '/playground' },
       { label: "Eng yaxshi AI dasturlash vositalari", href: '/blog/eng-yaxshi-ai-dasturlash-vositalari' },
@@ -258,6 +259,7 @@ export const BLOG_ARTICLES: BlogArticle[] = [
       { q: 'Bu vositalardan birini bepul sinab ko\'rsam bo\'ladimi?', a: "GitHub Copilot'ning cheklangan bepul rejasi bor. Claude Code esa bepul claude.ai rejasiga kirmaydi. Shartlar o'zgarib turadi, rasmiy saytdan tekshiring." },
     ],
     related: [
+      { label: "Aidevix CLI: terminaldagi AI agentlar menyusi", href: '/cli' },
       { label: 'Claude Code qo\'llanmasi', href: '/blog/claude-code-nima-qollanma' },
       { label: 'Cursor AI qo\'llanmasi', href: '/blog/cursor-ai-qollanma' },
       { label: "Prompt engineering asoslari", href: '/blog/prompt-engineering-asoslari' },

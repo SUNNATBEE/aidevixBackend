@@ -42,6 +42,7 @@ export default function Footer() {
       title: 'Tizimlar',
       links: [
         { label: 'AI Playground', to: '/playground' },
+        { label: 'Aidevix CLI', to: '/cli' },
         { label: 'Kunlik Challenge', to: '/challenges' },
         { label: 'Reyting (Top)', to: '/leaderboard' },
         { label: 'Qisqa videolar', to: '/videos' },

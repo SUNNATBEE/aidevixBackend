@@ -1,6 +1,7 @@
 import { MetadataRoute } from 'next'
 import { SSR_API_BASE_URL } from '@/utils/constants'
 import { BLOG_ARTICLES } from '@/data/blogArticles'
+import { CLI_UPDATED } from '@/data/cli'
 import { COURSE_CATEGORIES } from '@/data/courseCategories'
 import { SERVICES, SERVICES_UPDATED } from '@/data/services'
 import { CASE_STUDIES, CASES_UPDATED } from '@/data/caseStudies'
@@ -153,6 +154,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { url: `${BASE}/projects`,    lastModified: new Date('2026-07-07'), changeFrequency: 'monthly', priority: 0.6 },
     { url: `${BASE}/team`,        lastModified: FOUNDER_PAGES_UPDATED,  changeFrequency: 'monthly', priority: 0.8 },
     { url: `${BASE}/blog`,        ...blogUpdated, changeFrequency: 'weekly',  priority: 0.5 },
+    { url: `${BASE}/cli`,         lastModified: new Date(CLI_UPDATED), changeFrequency: 'monthly', priority: 0.7 },
     ...serviceUrls,
     ...caseUrls,
     ...categoryUrls,

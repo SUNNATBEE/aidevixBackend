@@ -1,0 +1,42 @@
+/* Yakuniy holat server HTML'da turadi; animatsiya faqat kechiktirib ko'rsatadi. */
+.screen {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace;
+  font-size: clamp(11px, 3.2vw, 14px);
+  line-height: 1.55;
+  white-space: pre;
+}
+.logo { line-height: 1.18; }
+.ch {
+  animation:
+    show 1ms linear var(--d) both,
+    caret 90ms steps(1) var(--d);
+}
+.block { background: currentColor; }
+.line { animation: show 1ms linear var(--d) both; }
+.mark {
+  -webkit-mask: url('/cli/ad-mark.png') center / contain no-repeat;
+  mask: url('/cli/ad-mark.png') center / contain no-repeat;
+  aspect-ratio: 380 / 251;
+  background: linear-gradient(135deg, #00ffff, #87afff 40%, #ff87d7 65%, #5f00ff);
+  animation: settle 500ms ease-out var(--d) both;
+}
+.cursor {
+  display: inline-block;
+  width: 0.6em;
+  height: 1.1em;
+  vertical-align: text-bottom;
+  background: #e6edf3;
+  animation:
+    show 1ms linear var(--d) both,
+    blink 900ms steps(1) var(--d) 3;
+}
+.paused * { animation-play-state: paused !important; }
+
+@keyframes show { from { opacity: 0; } to { opacity: 1; } }
+@keyframes caret { from, to { background: #e6edf3; color: #e6edf3; } }
+@keyframes blink { 50% { opacity: 0; } }
+@keyframes settle { from { opacity: 0; transform: scale(0.94); filter: blur(4px); } to { opacity: 1; transform: none; filter: none; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .ch, .line, .mark, .cursor { animation: none; }
+}
