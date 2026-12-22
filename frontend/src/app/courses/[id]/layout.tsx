@@ -1,21 +1,10 @@
 import { Metadata } from 'next';
-import { SSR_API_BASE_URL } from '@utils/constants';
+import { fetchCourse } from '@/utils/fetchCourse';
 import { safeJsonLd } from '@utils/jsonLd';
 
 interface Props {
   params: Promise<{ id: string }>;
   children: React.ReactNode;
-}
-
-async function fetchCourse(id: string) {
-  try {
-    const res = await fetch(`${SSR_API_BASE_URL}courses/${id}`, { next: { revalidate: 3600 } });
-    if (!res.ok) return null;
-    const data = await res.json();
-    return data?.data?.course || null;
-  } catch {
-    return null;
-  }
 }
 
 function absoluteUrl(src: string | undefined): string | null {

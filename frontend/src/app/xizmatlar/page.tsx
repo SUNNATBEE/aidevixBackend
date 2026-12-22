@@ -9,9 +9,9 @@ const URL_ = `${BASE}/xizmatlar`;
 // Xizmatlar hub — "O'zbekistonda AI joriy qilish / avtomatlashtirish / AI agent /
 // AI trening kim qiladi?" so'rovlari uchun markaziy sahifa. Statik (SSG).
 export const metadata: Metadata = {
-  title: "Biznes uchun AI xizmatlari — integratsiya, avtomatlashtirish, AI agentlar, trening",
+  title: "O'zbekistonda biznes uchun AI xizmatlari",
   description:
-    "Aidevix O'zbekistonda biznesga sun'iy intellektni joriy qiladi: AI integratsiya, jarayonlarni avtomatlashtirish, AI agentlar yaratish va korporativ AI treninglar. Toshkent, o'zbek/rus/ingliz.",
+    "Aidevix O'zbekistonda biznesga sun'iy intellektni joriy qiladi: AI integratsiya, jarayonlarni avtomatlashtirish, AI agentlar va korporativ treninglar. Toshkent.",
   keywords: [
     "AI xizmatlari O'zbekiston", "sun'iy intellektni joriy qilish", 'AI integratsiya', 'AI avtomatlashtirish',
     'AI agent yaratish', 'korporativ AI trening', 'AI kompaniya Toshkent', 'AI konsalting O\'zbekiston',

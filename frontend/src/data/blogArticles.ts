@@ -11,7 +11,8 @@ export type ArticleBlock =
 
 export type BlogArticle = {
   slug: string;
-  title: string; // brandsiz — template "| Aidevix" qo'shadi
+  title: string; // <h1>; seoTitle bo'lmasa meta title ham shu
+  seoTitle?: string; // qisqa meta title (≤60 belgi, brand bilan)
   description: string; // meta description (~150 belgi)
   keywords: string[];
   category: string;
@@ -253,6 +254,7 @@ export const BLOG_ARTICLES: BlogArticle[] = [
   {
     slug: 'chatgpt-nima-qanday-foydalanish',
     title: 'ChatGPT\'dan qanday to\'g\'ri foydalanish kerak? | To\'liq qo\'llanma',
+    seoTitle: "ChatGPT'dan qanday foydalanish: qo'llanma",
     description:
       "Siz ChatGPT\'dan to'g'ri foydalanyapsizmi? Ushbu o'quv qo'llanmada AI'ni ishda, o'qish va dasturlashda 10 barobar samarali ishlatish sirlarini o'rganasiz.",
     keywords: [
@@ -397,6 +399,7 @@ export const BLOG_ARTICLES: BlogArticle[] = [
   {
     slug: 'it-kasblari-va-maoshlari',
     title: "IT kasblari va maoshlari: qaysi yo'nalishni tanlash kerak (2026)",
+    seoTitle: "IT kasblari va maoshlari (2026)",
     description:
       "O'zbekistonda va dunyoda IT kasblari, ularning maoshlari va talab darajasi: frontend, backend, AI, kiberxavfsizlik, dizayn. Qaysi IT kasb sizga mos?",
     keywords: [
@@ -537,6 +540,7 @@ export const BLOG_ARTICLES: BlogArticle[] = [
   {
     slug: 'frontend-developer-qanday-bolish',
     title: 'Frontend developer qanday bo\'lish mumkin: to\'liq yo\'l xaritasi',
+    seoTitle: "Frontend developer qanday bo'lish mumkin",
     description:
       "Frontend developer bo'lish uchun nimalarni o'rganish kerak: HTML, CSS, JavaScript, React. Bosqichma-bosqich yo'l xaritasi va ishga kirish maslahatlari.",
     keywords: [

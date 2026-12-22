@@ -220,7 +220,7 @@ export default function Footer() {
           style={{ borderTop: `1px solid ${borderClr}` }}
         >
           <p className={`text-xs font-medium ${copyText}`}>
-            {t('footer.copyright')}
+            {t('footer.copyright', { year: String(new Date().getFullYear()) })}
           </p>
           <div className={`flex flex-wrap items-center justify-center gap-3 text-xs font-medium ${copyText}`}>
             <span>{t('footer.location')}</span>

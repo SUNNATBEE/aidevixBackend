@@ -80,7 +80,7 @@ export default function LoginPage() {
         </div>
 
         <div className={`mt-8 sm:mt-12 text-center text-[11px] sm:text-xs relative sm:absolute sm:bottom-8 ${isDark ? 'text-slate-500/70' : 'text-slate-400'}`}>
-          {t('footer.copyright')}
+          {t('footer.copyright', { year: String(new Date().getFullYear()) })}
         </div>
       </div>
     </div>

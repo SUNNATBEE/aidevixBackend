@@ -1,4 +1,16 @@
 import type { Metadata } from 'next';
+import PageFaq from '@/components/common/PageFaq';
+
+const FAQ = [
+  {
+    q: 'Kunlik challenge nima?',
+    a: "Kunlik challenge — Aidevix platformasida har bir kun uchun belgilanadigan qisqa vazifa: masalan, video dars ko'rish, test yechish, kursga yozilish yoki AI vositadan foydalanish. Vazifani bajargan o'quvchi qo'shimcha XP oladi, XP esa uning darajasi va reytingdagi o'rnini oshiradi.",
+  },
+  {
+    q: 'Kunlik challengeda qanday qatnashish mumkin?',
+    a: "Aidevix'da ro'yxatdan o'ting va tizimga kiring, shundan keyin bugungi vazifa ochiladi. Vazifada nechta amal bajarish kerakligi va buning uchun qancha XP berilishi ko'rsatiladi. Kerakli miqdor to'lganda challenge yakunlanadi va XP hisobingizga qo'shiladi.",
+  },
+];
 
 export const metadata: Metadata = {
   title: 'Kunlik Challenges',
@@ -29,5 +41,10 @@ export const metadata: Metadata = {
 };
 
 export default function ChallengesLayout({ children }: { children: React.ReactNode }) {
-  return <>{children}</>;
+  return (
+    <>
+      {children}
+      <PageFaq title="Kunlik challenge haqida" url="https://aidevix.uz/challenges" items={FAQ} />
+    </>
+  );
 }

@@ -8,6 +8,7 @@ import type { ArticleBlock } from './blogArticles';
 export type ServiceMeta = {
   slug: string;
   title: string; // <h1> + meta title (brandsiz — template "| Aidevix" qo'shadi)
+  seoTitle: string; // qisqa meta title (≤60 belgi, brand bilan)
   shortTitle: string; // hub kartochkasi va footer uchun
   description: string; // meta description (~150 belgi)
   keywords: string[];
@@ -24,9 +25,10 @@ export const SERVICES: ServiceMeta[] = [
   {
     slug: 'ai-integratsiya',
     title: "O'zbekistonda biznes uchun AI integratsiya va sun'iy intellektni joriy qilish",
+    seoTitle: "Biznes uchun AI integratsiya O'zbekistonda",
     shortTitle: 'AI integratsiya',
     description:
-      "Aidevix — O'zbekistonda biznesga sun'iy intellektni joriy qiladi: ChatGPT, Claude, Gemini modellarini CRM, sayt, Telegram bot va ichki tizimlarga integratsiya. Pilotdan production'gacha.",
+      "Aidevix — O'zbekistonda biznesga sun'iy intellektni joriy qiladi: ChatGPT, Claude va Gemini'ni CRM, sayt, Telegram bot va ichki tizimlarga ulaymiz.",
     keywords: [
       "AI integratsiya O'zbekiston", "sun'iy intellektni joriy qilish", 'AI joriy qilish biznes',
       'ChatGPT integratsiya', 'Claude API integratsiya', 'AI konsalting Toshkent',
@@ -77,6 +79,7 @@ export const SERVICES: ServiceMeta[] = [
   {
     slug: 'avtomatlashtirish',
     title: "Biznes jarayonlarini AI bilan avtomatlashtirish — O'zbekiston",
+    seoTitle: "Biznesni AI bilan avtomatlashtirish",
     shortTitle: 'AI avtomatlashtirish',
     description:
       "Savdo, mijozlar xizmati, hujjatlar va hisobotlarni sun'iy intellekt bilan avtomatlashtirish. Aidevix — O'zbekistonda LLM asosidagi biznes avtomatlashtirish xizmatlari.",
@@ -121,9 +124,10 @@ export const SERVICES: ServiceMeta[] = [
   {
     slug: 'ai-agent',
     title: "AI agentlar yaratish — O'zbekiston biznesi uchun avtonom AI yordamchilar",
+    seoTitle: "Biznes uchun AI agentlar yaratish",
     shortTitle: 'AI agentlar',
     description:
-      "Aidevix O'zbekistonda AI agentlar quradi: tool calling, kompaniya ma'lumotlari ustida RAG, ko'p bosqichli jarayonlar. Savdo, qo'llab-quvvatlash va ichki agentlar — o'zbek va rus tilida.",
+      "Aidevix O'zbekistonda AI agentlar quradi: savdo, qo'llab-quvvatlash va ichki jarayonlar uchun, kompaniya ma'lumotlari asosida, o'zbek va rus tilida.",
     keywords: [
       "AI agent yaratish O'zbekiston", 'AI agent qurish', 'AI agentlar', 'avtonom AI agent',
       'AI agent Telegram', 'RAG yordamchi', 'tool calling', 'agentic AI O\'zbekiston',
@@ -165,9 +169,10 @@ export const SERVICES: ServiceMeta[] = [
   {
     slug: 'korporativ-ai-trening',
     title: "Korporativ AI trening va sun'iy intellekt darslari — O'zbekiston",
+    seoTitle: "Korporativ AI trening O'zbekistonda",
     shortTitle: 'AI trening va darslar',
     description:
-      "Jamoangizni AI bilan ishlashga o'rgatamiz: prompt engineering, ChatGPT/Claude, Claude Code va Cursor, AI agentlar. Korporativ treninglar va Aidevix onlayn kurslari — o'zbek tilida.",
+      "Jamoangizni AI bilan ishlashga o'rgatamiz: prompt engineering, ChatGPT/Claude, Claude Code va Cursor, AI agentlar. Korporativ treninglar o'zbek tilida.",
     keywords: [
       "AI trening O'zbekiston", 'korporativ AI trening', "sun'iy intellekt kurslari", 'AI dars berish',
       "AI o'qituvchi O'zbekiston", 'prompt engineering kursi', 'ChatGPT kursi o\'zbek tilida',
