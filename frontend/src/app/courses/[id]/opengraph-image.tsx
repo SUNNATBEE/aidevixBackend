@@ -1,5 +1,5 @@
 import { ImageResponse } from 'next/og';
-import { SSR_API_BASE_URL } from '@utils/constants';
+import { getCourse } from '@/utils/courseApi';
 
 // SEO-2: Kurs sahifasi uchun dinamik OpenGraph rasm (1200x630).
 // Kurs sarlavhasi + kategoriyasi + Aidevix brendi dark navy fonda.
@@ -9,26 +9,13 @@ export const alt = 'Aidevix kursi';
 export const size = { width: 1200, height: 630 };
 export const contentType = 'image/png';
 
-async function fetchCourse(id: string): Promise<{ title: string; category?: string } | null> {
-  try {
-    const res = await fetch(`${SSR_API_BASE_URL}courses/${id}`, { next: { revalidate: 3600 } });
-    if (!res.ok) return null;
-    const data = await res.json();
-    const course = data?.data?.course;
-    if (!course?.title) return null;
-    return { title: course.title, category: course.category };
-  } catch {
-    return null;
-  }
-}
-
 export default async function CourseOpengraphImage({
   params,
 }: {
   params: Promise<{ id: string }>;
 }) {
   const { id } = await params;
-  const course = await fetchCourse(id);
+  const course = await getCourse(id);
   const title = course?.title || 'Dasturlash kursi';
   const label = course?.category || 'Kurs';
 

@@ -3,7 +3,7 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { notFound } from 'next/navigation';
 import { safeJsonLd } from '@/utils/jsonLd';
-import { SSR_API_BASE_URL } from '@/utils/constants';
+import { getCourseList } from '@/utils/courseApi';
 import { COURSE_CATEGORIES, getCategory, buildCategoryFaq } from '@/data/courseCategories';
 
 const BASE = 'https://aidevix.uz';
@@ -60,18 +60,8 @@ export async function generateMetadata(
 }
 
 async function getCoursesByCategory(slug: string): Promise<Course[]> {
-  if (!SSR_API_BASE_URL.startsWith('http')) return [];
-  try {
-    const res = await fetch(
-      `${SSR_API_BASE_URL}courses?category=${encodeURIComponent(slug)}&limit=24`,
-      { next: { revalidate: 1800 } },
-    );
-    if (!res.ok) return [];
-    const data = await res.json();
-    return (data?.data?.courses || []) as Course[];
-  } catch {
-    return [];
-  }
+  const { courses } = await getCourseList(`courses?category=${encodeURIComponent(slug)}&limit=24`, { category: slug });
+  return courses;
 }
 
 export default async function CategoryPage(

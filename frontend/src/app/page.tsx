@@ -1,6 +1,7 @@
 import { Metadata } from 'next';
 import HomeClient from '@/components/home/HomeClient';
 import { SSR_API_BASE_URL } from '@/utils/constants';
+import { getTopCourses } from '@/utils/courseApi';
 import { safeJsonLd } from '@/utils/jsonLd';
 import AiServicesStrip from '@/components/home/AiServicesStrip';
 
@@ -29,17 +30,6 @@ export const metadata: Metadata = {
 };
 
 // Server functions to fetch data (SSR/ISR)
-async function getTopCourses() {
-  try {
-    const res = await fetch(`${SSR_API_BASE_URL}courses/top?limit=8`, { next: { revalidate: 1800 } });
-    if (!res.ok) return [];
-    const data = await res.json();
-    return data.data?.courses || [];
-  } catch (e) {
-    return [];
-  }
-}
-
 async function getTopVideos() {
   try {
     const res = await fetch(`${SSR_API_BASE_URL}videos/top?limit=6`, { next: { revalidate: 1800 } });
@@ -73,7 +63,7 @@ async function getHomeStats() {
 export default async function HomePage() {
   // Fetch data on server in parallel for maximum performance
   const [initialCourses, initialVideos, initialStats] = await Promise.all([
-    getTopCourses(),
+    getTopCourses(8),
     getTopVideos(),
     getHomeStats(),
   ]);

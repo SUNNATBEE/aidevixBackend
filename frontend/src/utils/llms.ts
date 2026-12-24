@@ -4,7 +4,7 @@
 // blogArticles/courseCategories va jonli kurslar API'sidan olinadi — qo'lda
 // yangilanadigan statik fayl kabi eskirib qolmaydi.
 
-import { SSR_API_BASE_URL } from '@/utils/constants';
+import { getCourseList } from '@/utils/courseApi';
 import { BLOG_ARTICLES, type BlogArticle } from '@/data/blogArticles';
 import { COURSE_CATEGORIES } from '@/data/courseCategories';
 import { SERVICES } from '@/data/services';
@@ -31,17 +31,7 @@ const LEVELS: Record<string, string> = {
 };
 
 async function fetchCourses(): Promise<LlmsCourse[]> {
-  if (!SSR_API_BASE_URL.startsWith('http')) return [];
-  try {
-    const res = await fetch(`${SSR_API_BASE_URL}courses?limit=50&sort=newest`, {
-      next: { revalidate: 3600 },
-    });
-    if (!res.ok) return [];
-    const data = await res.json();
-    return (data?.data?.courses || []) as LlmsCourse[];
-  } catch {
-    return [];
-  }
+  return (await getCourseList('courses?limit=50&sort=newest', {}, 3600)).courses;
 }
 
 const oneLine = (s: string) => s.replace(/\s+/g, ' ').trim();
