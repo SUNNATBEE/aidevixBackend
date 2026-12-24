@@ -1,5 +1,5 @@
 import { safeJsonLd } from '@/utils/jsonLd';
-import { SSR_API_BASE_URL } from '@/utils/constants';
+import { getTopCourses } from '@/utils/courseApi';
 import { coursesMetadata } from './metadata';
 import { COURSES_FAQ } from '@/data/coursesFaq';
 import SeoContent from './SeoContent';
@@ -19,26 +19,12 @@ type Course = {
   category?: string;
 };
 
-async function getTopCourses(): Promise<Course[]> {
-  if (!SSR_API_BASE_URL.startsWith('http')) return [];
-  try {
-    const res = await fetch(`${SSR_API_BASE_URL}courses/top?limit=12`, {
-      next: { revalidate: 1800 },
-    });
-    if (!res.ok) return [];
-    const data = await res.json();
-    return (data?.data?.courses || []) as Course[];
-  } catch {
-    return [];
-  }
-}
-
 export default async function CoursesLayout({
   children,
 }: {
   children: React.ReactNode;
 }) {
-  const courses = await getTopCourses();
+  const courses = (await getTopCourses(12)) as Course[];
 
   const collectionSchema = {
     '@context': 'https://schema.org',

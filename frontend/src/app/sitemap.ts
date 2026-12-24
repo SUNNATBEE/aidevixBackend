@@ -1,5 +1,6 @@
 import { MetadataRoute } from 'next'
 import { SSR_API_BASE_URL } from '@/utils/constants'
+import { getCourseList } from '@/utils/courseApi'
 import { BLOG_ARTICLES } from '@/data/blogArticles'
 import { COURSE_CATEGORIES } from '@/data/courseCategories'
 import { SERVICES, SERVICES_UPDATED } from '@/data/services'
@@ -64,14 +65,14 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   // Bonus-14: /courses/sitemap endpoint'i 50-limit clamp'dan xoli (max 5000)
   // va slug ma'lumotini qaytaradi. Fallback: eski /courses?limit=500 (deploy oldin).
   const [rawCourses, rankedUsers] = await Promise.all([
-    fetchJson<Course>(`${SSR_API_BASE_URL}courses/sitemap`, 'courses'),
+    getCourseList('courses/sitemap', {}, 3600).then((r) => r.courses as Course[]),
     fetchJson<RankedUser>(`${SSR_API_BASE_URL}ranking/users?limit=500`, 'users'),
   ]);
 
   // Yangi endpoint ishlasa uni ishlat, aks holda eski fallback
   const courses: Course[] = rawCourses.length > 0
     ? rawCourses
-    : await fetchJson<Course>(`${SSR_API_BASE_URL}courses?limit=500`, 'courses');
+    : (await getCourseList('courses?limit=500', {}, 3600)).courses;
 
   const now = new Date();
 

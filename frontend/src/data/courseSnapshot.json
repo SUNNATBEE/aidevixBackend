@@ -1,0 +1,1331 @@
+[
+  {
+    "_id": "6a21a8e4e0d70e38830eb33b",
+    "title": "Web3 & Solidity: Smart Kontraktlar",
+    "description": "Ethereum tarmog'ida tokenlar chiqarish, NFT bozorlari va Smart Kontraktlarni Solidity da yozish.",
+    "thumbnail": "/course-logos/ethereum.svg",
+    "price": 599000,
+    "instructor": {
+      "username": "aidevix_admin"
+    },
+    "videos": [
+      {
+        "_id": "6a21a8e4e0d70e38830eb33d",
+        "title": "1-Dars: Blokcheyn va Kriptovalyuta",
+        "description": "Ethereum tranzaksiyalari va Wallet o'rnatish",
+        "order": 0,
+        "duration": 2000,
+        "thumbnail": null
+      },
+      {
+        "_id": "6a21a8e4e0d70e38830eb33f",
+        "title": "2-Dars: Solidity asoslari",
+        "description": "Smart kontraktlar yozish va deploy qilish",
+        "order": 1,
+        "duration": 2500,
+        "thumbnail": null
+      }
+    ],
+    "isActive": true,
+    "category": "web3",
+    "viewCount": 22555,
+    "studentsCount": 4200,
+    "rating": 4.9,
+    "ratingCount": 1800,
+    "level": "advanced",
+    "isFree": false,
+    "totalDuration": 4500,
+    "createdAt": "2026-06-04T16:33:40.433Z",
+    "updatedAt": "2026-10-06T09:45:43.878Z",
+    "metaKeywords": [],
+    "slug": "web3-solidity-smart-kontraktlar"
+  },
+  {
+    "_id": "6a21a8e4e0d70e38830eb334",
+    "title": "No-Code: Kod yozmasdan Ilova Yaratish",
+    "description": "Webflow va FlutterFlow yordamida dasturlashni umuman bilmagan holda 1 haftada to'laqonli mobil va web ilovalar yig'ish.",
+    "thumbnail": "/course-logos/webflow.svg",
+    "price": 349000,
+    "instructor": {
+      "username": "aidevix_admin"
+    },
+    "videos": [
+      {
+        "_id": "6a21a8e4e0d70e38830eb336",
+        "title": "1-Dars: FlutterFlow Asoslari",
+        "description": "Drag and Drop orqali UI qurish",
+        "order": 0,
+        "duration": 2000,
+        "thumbnail": null
+      },
+      {
+        "_id": "6a21a8e4e0d70e38830eb338",
+        "title": "2-Dars: Baza ulash",
+        "description": "Supabase bilan Firebase o'zaro integratsiyasi",
+        "order": 1,
+        "duration": 2200,
+        "thumbnail": null
+      }
+    ],
+    "isActive": true,
+    "category": "nocode",
+    "viewCount": 18525,
+    "studentsCount": 5000,
+    "rating": 4.6,
+    "ratingCount": 1000,
+    "level": "beginner",
+    "isFree": false,
+    "totalDuration": 4200,
+    "createdAt": "2026-06-04T16:33:40.030Z",
+    "updatedAt": "2026-10-06T07:55:09.600Z",
+    "metaKeywords": [],
+    "slug": "no-code-kod-yozmasdan-ilova-yaratish"
+  },
+  {
+    "_id": "6a21a8e3e0d70e38830eb32d",
+    "title": "Upwork va Fiverr: Top Developer Bo'lish",
+    "description": "Freelance platformalarida profilni to'ldirish, portfolio yaratish, cover letter yozish va chet ellik mijozlar bilan muloqot qilish sirlari.",
+    "thumbnail": "/course-logos/upwork.svg",
+    "price": 199000,
+    "instructor": {
+      "username": "aidevix_admin"
+    },
+    "videos": [
+      {
+        "_id": "6a21a8e3e0d70e38830eb32f",
+        "title": "1-Dars: Upwork haqida",
+        "description": "Profil 100% to'ldirish va Approve qilish",
+        "order": 0,
+        "duration": 1500,
+        "thumbnail": null
+      },
+      {
+        "_id": "6a21a8e3e0d70e38830eb331",
+        "title": "2-Dars: Cover Letter yozish",
+        "description": "Mijozni qiziqtiradigan murojaat yozish",
+        "order": 1,
+        "duration": 1800,
+        "thumbnail": null
+      }
+    ],
+    "isActive": true,
+    "category": "career",
+    "viewCount": 40679,
+    "studentsCount": 15000,
+    "rating": 5,
+    "ratingCount": 3400,
+    "level": "beginner",
+    "isFree": false,
+    "totalDuration": 3300,
+    "createdAt": "2026-06-04T16:33:39.056Z",
+    "updatedAt": "2026-10-06T07:55:09.613Z",
+    "metaKeywords": [],
+    "slug": "upwork-va-fiverr-top-developer-bolish"
+  },
+  {
+    "_id": "6a21a8e2e0d70e38830eb324",
+    "title": "Etik Xakerlik va Kiberxavfsizlik",
+    "description": "Web zaifliklarni topish (SQLi, XSS, CSRF), Kali Linux dasturlari va Bug Bounty orqali internetda xavfsizlikni ta'minlash.",
+    "thumbnail": "/course-logos/security.svg",
+    "price": 499000,
+    "instructor": {
+      "username": "aidevix_admin"
+    },
+    "videos": [
+      {
+        "_id": "6a21a8e2e0d70e38830eb326",
+        "title": "1-Dars: Axborot Xavfsizligi Asoslari",
+        "description": "Network asoslari va Kali Linux o'rnatish",
+        "order": 0,
+        "duration": 2000,
+        "thumbnail": null
+      },
+      {
+        "_id": "6a21a8e2e0d70e38830eb328",
+        "title": "2-Dars: Web zaifliklar (OWASP Top 10)",
+        "description": "SQL Injection, XSS amalda",
+        "order": 1,
+        "duration": 2500,
+        "thumbnail": null
+      },
+      {
+        "_id": "6a21a8e2e0d70e38830eb32a",
+        "title": "3-Dars: Bug Bounty Platformalari",
+        "description": "HackerOne da qanday pul ishlash mumkin?",
+        "order": 2,
+        "duration": 1800,
+        "thumbnail": null
+      }
+    ],
+    "isActive": true,
+    "category": "security",
+    "viewCount": 30584,
+    "studentsCount": 6500,
+    "rating": 4.8,
+    "ratingCount": 2100,
+    "level": "advanced",
+    "isFree": false,
+    "totalDuration": 6300,
+    "createdAt": "2026-06-04T16:33:38.521Z",
+    "updatedAt": "2026-10-06T07:55:07.609Z",
+    "metaKeywords": [],
+    "slug": "etik-xakerlik-va-kiberxavfsizlik"
+  },
+  {
+    "_id": "6a21a8e1e0d70e38830eb317",
+    "title": "Telegram Mini Apps & Botlar",
+    "description": "Zamonaviy Telegram Mini App'lar (WebApps), murakkab botlar yaratish, to'lov tizimlarini o'rnatish (Payme, Click, Telegram Stars).",
+    "thumbnail": "/course-logos/telegram.svg",
+    "price": 349000,
+    "instructor": {
+      "username": "aidevix_admin"
+    },
+    "videos": [
+      {
+        "_id": "6a21a8e2e0d70e38830eb319",
+        "title": "1-Dars: Telegraf (Node.js) va Aiogram (Python) asoslari",
+        "description": "Node.js va Python da zamonaviy bot yaratish",
+        "order": 0,
+        "duration": 1800,
+        "thumbnail": null
+      },
+      {
+        "_id": "6a21a8e2e0d70e38830eb31b",
+        "title": "2-Dars: Telegram Mini Apps (TMA) yaratish",
+        "description": "React, Next.js ilovalarni bot ichiga moslashtirish",
+        "order": 1,
+        "duration": 2500,
+        "thumbnail": null
+      },
+      {
+        "_id": "6a21a8e2e0d70e38830eb31d",
+        "title": "3-Dars: To'lov Tizimlari",
+        "description": "Telegram Stars va Payme/Click ulanishi",
+        "order": 2,
+        "duration": 2100,
+        "thumbnail": null
+      }
+    ],
+    "isActive": true,
+    "category": "telegram",
+    "viewCount": 25471,
+    "studentsCount": 8200,
+    "rating": 4.9,
+    "ratingCount": 1540,
+    "level": "intermediate",
+    "isFree": false,
+    "totalDuration": 6400,
+    "createdAt": "2026-06-04T16:33:37.921Z",
+    "updatedAt": "2026-10-06T07:55:08.601Z",
+    "metaKeywords": [],
+    "slug": "telegram-mini-apps-botlar"
+  },
+  {
+    "_id": "6a21a8e1e0d70e38830eb308",
+    "title": "ChatGPT & OpenAI: Professional API Integratsiya",
+    "description": "OpenAI ChatGPT vositasidan kundalik ishlab chiquvchi yordamchisi sifatida foydalanish, Prompt dizayni, GPT-4o arxitekturasi.",
+    "thumbnail": "/course-logos/chatgpt.svg",
+    "price": 349000,
+    "instructor": {
+      "username": "aidevix_admin"
+    },
+    "videos": [
+      {
+        "_id": "6a21a8e1e0d70e38830eb30a",
+        "title": "1-Dars: ChatGPT Asoslari",
+        "description": "Yangi boshlovchilar uchun ChatGPT bilan qanday suhbatlashish zarur.",
+        "order": 0,
+        "duration": 1500,
+        "thumbnail": null
+      },
+      {
+        "_id": "6a21a8e1e0d70e38830eb30c",
+        "title": "2-Dars: Murakkab Promptlar (Zero-shot, Few-shot)",
+        "description": "To'g'ri xulosa olish uchun kontekstdan foydalanish strategiyalari.",
+        "order": 1,
+        "duration": 2100,
+        "thumbnail": null
+      },
+      {
+        "_id": "6a21a8e1e0d70e38830eb30e",
+        "title": "3-Dars: OpenAI API Platformasi",
+        "description": "API ulanishi, Billing, Error tahlili.",
+        "order": 2,
+        "duration": 1800,
+        "thumbnail": null
+      },
+      {
+        "_id": "6a21a8e1e0d70e38830eb310",
+        "title": "4-Dars: Function Calling / Tools",
+        "description": "API vositasida funksiyalarni bajarish va ChatGPT ga o'z dastur funksiyalaringizni berish.",
+        "order": 3,
+        "duration": 2800,
+        "thumbnail": null
+      }
+    ],
+    "isActive": true,
+    "category": "ai",
+    "viewCount": 65718,
+    "studentsCount": 32000,
+    "rating": 4.9,
+    "ratingCount": 8800,
+    "level": "beginner",
+    "isFree": false,
+    "totalDuration": 8200,
+    "createdAt": "2026-06-04T16:33:37.035Z",
+    "updatedAt": "2026-10-06T08:03:56.153Z",
+    "metaKeywords": [],
+    "slug": "chatgpt-openai-professional-api-integratsiya"
+  },
+  {
+    "_id": "6a21a8e0e0d70e38830eb2fa",
+    "title": "Google Gemini Pro / Flash AI",
+    "description": "Eng tezkor AI modellaridan biri — Google Gemini (Pro, Flash modellari) API larini ilovalaringizga qanday qilib oson qo'shishni o'rganish.",
+    "thumbnail": "/course-logos/gemini.svg",
+    "price": 249000,
+    "instructor": {
+      "username": "aidevix_admin"
+    },
+    "videos": [
+      {
+        "_id": "6a21a8e0e0d70e38830eb2fc",
+        "title": "1-Dars: Google AI Studio va Kalit Olish",
+        "description": "BEPUL API kalitlarini topish va AI Studio interfeysi.",
+        "order": 0,
+        "duration": 1300,
+        "thumbnail": null
+      },
+      {
+        "_id": "6a21a8e0e0d70e38830eb2fe",
+        "title": "2-Dars: Gemini 1.5 Pro vs Flash",
+        "description": "Modellar o'rtasidagi farq va qay birini qayerda ishlatish kerak.",
+        "order": 1,
+        "duration": 1500,
+        "thumbnail": null
+      },
+      {
+        "_id": "6a21a8e0e0d70e38830eb300",
+        "title": "3-Dars: Rasm (Vision) va Matn",
+        "description": "Rasm yuklash va uni aniqlash API logikasi. Node.js va React misolida.",
+        "order": 2,
+        "duration": 2400,
+        "thumbnail": null
+      }
+    ],
+    "isActive": true,
+    "category": "ai",
+    "viewCount": 41628,
+    "studentsCount": 15800,
+    "rating": 4.7,
+    "ratingCount": 3100,
+    "level": "beginner",
+    "isFree": false,
+    "totalDuration": 5200,
+    "createdAt": "2026-06-04T16:33:36.420Z",
+    "updatedAt": "2026-10-06T07:55:36.492Z",
+    "metaKeywords": [],
+    "slug": "google-gemini-pro-flash-ai"
+  },
+  {
+    "_id": "6a21a8dfe0d70e38830eb2eb",
+    "title": "Claude Code va Anthropic: CLI da Kodlash",
+    "description": "Anthropic tomonidan yaratilgan ilg'or Claude 3.5 Sonnet modellarini va Claude Code terminal uskunasini chuqur o'rganish.",
+    "thumbnail": "/course-logos/claude.svg",
+    "price": 399000,
+    "instructor": {
+      "username": "aidevix_admin"
+    },
+    "videos": [
+      {
+        "_id": "6a21a8dfe0d70e38830eb2ed",
+        "title": "1-Dars: Claude nima va uning farqi",
+        "description": "Anthropic ning ishonchli AI modellari va context length kuchi.",
+        "order": 0,
+        "duration": 1200,
+        "thumbnail": null
+      },
+      {
+        "_id": "6a21a8dfe0d70e38830eb2ef",
+        "title": "2-Dars: Claude Code O'rnatish (CLI)",
+        "description": "Terminal dan chiqmagan holda kodlash agentidan foydalanish.",
+        "order": 1,
+        "duration": 1600,
+        "thumbnail": null
+      },
+      {
+        "_id": "6a21a8dfe0d70e38830eb2f1",
+        "title": "3-Dars: Terminal CLI commands",
+        "description": "Bug fiksing, testlar yozdirish va Claude Code qoidalari.",
+        "order": 2,
+        "duration": 2000,
+        "thumbnail": null
+      },
+      {
+        "_id": "6a21a8dfe0d70e38830eb2f3",
+        "title": "4-Dars: Anthropic API",
+        "description": "Loyiha kodiga API yordamida Claude 3.5 Sonnet kiritish.",
+        "order": 3,
+        "duration": 2500,
+        "thumbnail": null
+      }
+    ],
+    "isActive": true,
+    "category": "ai",
+    "viewCount": 38705,
+    "studentsCount": 10400,
+    "rating": 4.8,
+    "ratingCount": 2200,
+    "level": "intermediate",
+    "isFree": false,
+    "totalDuration": 7300,
+    "createdAt": "2026-06-04T16:33:35.488Z",
+    "updatedAt": "2026-10-06T07:54:30.876Z",
+    "metaKeywords": [],
+    "slug": "claude-code-va-anthropic-cli-da-kodlash"
+  },
+  {
+    "_id": "6a21a8dee0d70e38830eb2dc",
+    "title": "Cursor AI: Tezkor Kod Yozish",
+    "description": "Cursor Editor yordamida dasturlash tezligini 10 barobarga oshirish. AI-First IDE imkoniyatlari, Composer xususiyatlari, va Chat orqali kod yozdirib olish.",
+    "thumbnail": "/course-logos/cursor.svg",
+    "price": 349000,
+    "instructor": {
+      "username": "aidevix_admin"
+    },
+    "videos": [
+      {
+        "_id": "6a21a8dee0d70e38830eb2de",
+        "title": "1-Dars: Cursor O'rnatish va VS Code dan o'tish",
+        "description": "Kengaytmalarni import qilish va ilk loyihani ochish.",
+        "order": 0,
+        "duration": 1500,
+        "thumbnail": null
+      },
+      {
+        "_id": "6a21a8dee0d70e38830eb2e0",
+        "title": "2-Dars: Cursor Chat va Inline AI (Cmd+K)",
+        "description": "Tab bilan kod yozish va xatolarni tuzatish (Cmd+K).",
+        "order": 1,
+        "duration": 1800,
+        "thumbnail": null
+      },
+      {
+        "_id": "6a21a8dfe0d70e38830eb2e2",
+        "title": "3-Dars: Composer (Ctrl+I) bilan Katta Loyihalar Yaratish",
+        "description": "Composer funksiyasining kuchi: butun boshli file arxitekturasini kodlashsiz qurish.",
+        "order": 2,
+        "duration": 2700,
+        "thumbnail": null
+      },
+      {
+        "_id": "6a21a8dfe0d70e38830eb2e4",
+        "title": "4-Dars: Maxsus (Custom) Qoidalar Yozish (Rules)",
+        "description": ".cursorrules faylidan foydalanib agentga loyiha standartini o'rgatish.",
+        "order": 3,
+        "duration": 2100,
+        "thumbnail": null
+      }
+    ],
+    "isActive": true,
+    "category": "ai",
+    "viewCount": 55620,
+    "studentsCount": 22000,
+    "rating": 4.9,
+    "ratingCount": 5200,
+    "level": "beginner",
+    "isFree": false,
+    "totalDuration": 8100,
+    "createdAt": "2026-06-04T16:33:34.741Z",
+    "updatedAt": "2026-10-06T09:57:25.359Z",
+    "metaKeywords": [],
+    "slug": "cursor-ai-tezkor-kod-yozish"
+  },
+  {
+    "_id": "6a21a8dee0d70e38830eb2cd",
+    "title": "Antigravity: Mukammal AI Agent",
+    "description": "Antigravity — dasturlash vazifalarini to'liq avtomatlashtiruvchi zamonaviy AI agenti. Arxitektura, workspace konfiguratsiyasi va murakkab muammolarni avtomatik tarzda hal qilishni o'rganish.",
+    "thumbnail": "/course-logos/antigravity.svg",
+    "price": 399000,
+    "instructor": {
+      "username": "aidevix_admin"
+    },
+    "videos": [
+      {
+        "_id": "6a21a8dee0d70e38830eb2cf",
+        "title": "1-Dars: Antigravity Agent bilan Tanishuv",
+        "description": "Antigravity dasturi nima? U nima uchun kerak?",
+        "order": 0,
+        "duration": 1800,
+        "thumbnail": null
+      },
+      {
+        "_id": "6a21a8dee0d70e38830eb2d1",
+        "title": "2-Dars: Ishchi muhit (Workspace) sozlash",
+        "description": "Agent uchun loyihani va muhitni to'g'ri tayyorlash.",
+        "order": 1,
+        "duration": 2100,
+        "thumbnail": null
+      },
+      {
+        "_id": "6a21a8dee0d70e38830eb2d3",
+        "title": "3-Dars: CLI va Konfiguratsiya",
+        "description": "Antigravity konfiguratsiyalari, flaglari va prompt yozish san'ati.",
+        "order": 2,
+        "duration": 2400,
+        "thumbnail": null
+      },
+      {
+        "_id": "6a21a8dee0d70e38830eb2d5",
+        "title": "4-Dars: Murakkab Tizimlarni Avtomatlashtirish",
+        "description": "Bir nechta microservice va katta proektlarda agentdan to'g'ri foydalanish.",
+        "order": 3,
+        "duration": 3200,
+        "thumbnail": null
+      }
+    ],
+    "isActive": true,
+    "category": "ai",
+    "viewCount": 15370,
+    "studentsCount": 3500,
+    "rating": 5,
+    "ratingCount": 1200,
+    "level": "advanced",
+    "isFree": false,
+    "totalDuration": 9500,
+    "createdAt": "2026-06-04T16:33:34.033Z",
+    "updatedAt": "2026-10-06T09:06:17.862Z",
+    "metaKeywords": [],
+    "slug": "antigravity-mukammal-ai-agent"
+  },
+  {
+    "_id": "6a21a8dbe0d70e38830eb2a1",
+    "title": "Next-Gen Backend: AI Agents & Distributed Systems",
+    "description": "Node.js va Express.js orqali aqlli AI agentlar uchun backend qurish. MongoDB, JWT xavfsizlik va yuqori yuklamali tizimlar arxitekturasini o'rganish.",
+    "thumbnail": "/course-logos/nodejs.svg",
+    "price": 399000,
+    "instructor": {
+      "username": "aidevix_admin"
+    },
+    "videos": [
+      {
+        "_id": "6a21a8dce0d70e38830eb2a3",
+        "title": "1-Dars: Node.js nima? O'rnatish va birinchi server",
+        "description": "Node.js arxitekturasi, event loop, CommonJS modullar.",
+        "order": 0,
+        "duration": 1080,
+        "thumbnail": null
+      },
+      {
+        "_id": "6a21a8dce0d70e38830eb2a5",
+        "title": "2-Dars: npm va package.json",
+        "description": "npm, nodemon, scripts, devDependencies.",
+        "order": 1,
+        "duration": 900,
+        "thumbnail": null
+      },
+      {
+        "_id": "6a21a8dce0d70e38830eb2a7",
+        "title": "3-Dars: Express.js asoslari",
+        "description": "Router, Request, Response, next(), middleware zanjiri.",
+        "order": 2,
+        "duration": 1440,
+        "thumbnail": null
+      },
+      {
+        "_id": "6a21a8dce0d70e38830eb2a9",
+        "title": "4-Dars: REST API yaratish (CRUD)",
+        "description": "GET, POST, PUT, DELETE, status kodlar, JSON response.",
+        "order": 3,
+        "duration": 1800,
+        "thumbnail": null
+      },
+      {
+        "_id": "6a21a8dce0d70e38830eb2ab",
+        "title": "5-Dars: Middleware (express.json, cors, morgan)",
+        "description": "Built-in va third-party middleware, custom middleware.",
+        "order": 4,
+        "duration": 1200,
+        "thumbnail": null
+      },
+      {
+        "_id": "6a21a8dce0d70e38830eb2ad",
+        "title": "6-Dars: MongoDB va Mongoose",
+        "description": "Schema, Model, CRUD operatsiyalar, Mongoose methods.",
+        "order": 5,
+        "duration": 2160,
+        "thumbnail": null
+      },
+      {
+        "_id": "6a21a8dce0d70e38830eb2af",
+        "title": "7-Dars: Environment Variables va dotenv",
+        "description": ".env fayl, process.env, secrets management.",
+        "order": 6,
+        "duration": 720,
+        "thumbnail": null
+      },
+      {
+        "_id": "6a21a8dce0d70e38830eb2b1",
+        "title": "8-Dars: JWT Autentifikatsiya",
+        "description": "JWT nima, sign, verify, access + refresh tokens.",
+        "order": 7,
+        "duration": 2160,
+        "thumbnail": null
+      },
+      {
+        "_id": "6a21a8dde0d70e38830eb2b3",
+        "title": "9-Dars: Bcrypt — Parol Shifrlash",
+        "description": "Hash yaratish, compare, salt rounds.",
+        "order": 8,
+        "duration": 900,
+        "thumbnail": null
+      },
+      {
+        "_id": "6a21a8dde0d70e38830eb2b5",
+        "title": "10-Dars: Fayl Yuklash (Multer)",
+        "description": "Rasm yuklash, fayl tekshiruvi, Cloudinary integratsiya.",
+        "order": 9,
+        "duration": 1440,
+        "thumbnail": null
+      },
+      {
+        "_id": "6a21a8dde0d70e38830eb2b7",
+        "title": "11-Dars: Error Handling Middleware",
+        "description": "Global error handler, custom error class, async wrapper.",
+        "order": 10,
+        "duration": 1080,
+        "thumbnail": null
+      },
+      {
+        "_id": "6a21a8dde0d70e38830eb2b9",
+        "title": "12-Dars: Validation (express-validator / Joi)",
+        "description": "Input tekshiruv, sanitization, custom validatorlar.",
+        "order": 11,
+        "duration": 1200,
+        "thumbnail": null
+      },
+      {
+        "_id": "6a21a8dde0d70e38830eb2bb",
+        "title": "13-Dars: Rate Limiting va Security",
+        "description": "express-rate-limit, helmet, CORS, SQL injection himoya.",
+        "order": 12,
+        "duration": 1080,
+        "thumbnail": null
+      },
+      {
+        "_id": "6a21a8dde0d70e38830eb2bd",
+        "title": "14-Dars: Deployment (Render, Railway)",
+        "description": "Production sozlamalar, environment, CI/CD basics.",
+        "order": 13,
+        "duration": 1440,
+        "thumbnail": null
+      }
+    ],
+    "isActive": true,
+    "category": "nodejs",
+    "viewCount": 21680,
+    "studentsCount": 6780,
+    "rating": 4.8,
+    "ratingCount": 1560,
+    "level": "intermediate",
+    "isFree": false,
+    "totalDuration": 18600,
+    "createdAt": "2026-06-04T16:33:31.976Z",
+    "updatedAt": "2026-10-06T08:02:56.275Z",
+    "metaKeywords": [],
+    "slug": "next-gen-backend-ai-agents-distributed-systems"
+  },
+  {
+    "_id": "6a21a8dae0d70e38830eb285",
+    "title": "Redux Toolkit: Murakkab State Boshqaruvi",
+    "description": "Redux Toolkit, createSlice, createAsyncThunk, RTK Query, middleware va persist. Katta React ilovalarida global state professional boshqarish.",
+    "thumbnail": "/course-logos/redux.svg",
+    "price": 199000,
+    "instructor": {
+      "username": "aidevix_admin"
+    },
+    "videos": [
+      {
+        "_id": "6a21a8dae0d70e38830eb287",
+        "title": "1-Dars: Redux nima? Context vs Redux",
+        "description": "Global state muammosi, Redux arxitekturasi.",
+        "order": 0,
+        "duration": 1080,
+        "thumbnail": null
+      },
+      {
+        "_id": "6a21a8dae0d70e38830eb289",
+        "title": "2-Dars: Redux Toolkit o'rnatish",
+        "description": "configureStore, Provider, DevTools.",
+        "order": 1,
+        "duration": 900,
+        "thumbnail": null
+      },
+      {
+        "_id": "6a21a8dbe0d70e38830eb28b",
+        "title": "3-Dars: createSlice va Reducers",
+        "description": "initialState, reducers, actions, immer.",
+        "order": 2,
+        "duration": 1440,
+        "thumbnail": null
+      },
+      {
+        "_id": "6a21a8dbe0d70e38830eb28d",
+        "title": "4-Dars: useSelector va useDispatch",
+        "description": "Store dan ma'lumot olish va action yuborish.",
+        "order": 3,
+        "duration": 1200,
+        "thumbnail": null
+      },
+      {
+        "_id": "6a21a8dbe0d70e38830eb28f",
+        "title": "5-Dars: createAsyncThunk",
+        "description": "Asinxron amallar, pending/fulfilled/rejected states.",
+        "order": 4,
+        "duration": 1800,
+        "thumbnail": null
+      },
+      {
+        "_id": "6a21a8dbe0d70e38830eb291",
+        "title": "6-Dars: RTK Query",
+        "description": "createApi, useGetQuery, useMutation, auto caching.",
+        "order": 5,
+        "duration": 2160,
+        "thumbnail": null
+      },
+      {
+        "_id": "6a21a8dbe0d70e38830eb293",
+        "title": "7-Dars: Redux Persist",
+        "description": "localStorage saqlash, whitelist/blacklist, rehydrate.",
+        "order": 6,
+        "duration": 1080,
+        "thumbnail": null
+      },
+      {
+        "_id": "6a21a8dbe0d70e38830eb295",
+        "title": "8-Dars: Selectors va Memoization",
+        "description": "createSelector, reselect, performance.",
+        "order": 7,
+        "duration": 1200,
+        "thumbnail": null
+      },
+      {
+        "_id": "6a21a8dbe0d70e38830eb297",
+        "title": "9-Dars: Middleware va Logger",
+        "description": "Custom middleware, redux-logger, action tracking.",
+        "order": 8,
+        "duration": 960,
+        "thumbnail": null
+      }
+    ],
+    "isActive": true,
+    "category": "react",
+    "viewCount": 10468,
+    "studentsCount": 3450,
+    "rating": 4.8,
+    "ratingCount": 780,
+    "level": "advanced",
+    "isFree": false,
+    "totalDuration": 11820,
+    "createdAt": "2026-06-04T16:33:30.741Z",
+    "updatedAt": "2026-10-06T08:03:05.881Z",
+    "metaKeywords": [],
+    "slug": "redux-toolkit-murakkab-state-boshqaruvi"
+  },
+  {
+    "_id": "6a21a8d8e0d70e38830eb257",
+    "title": "Product Architecture: React & Meta-Frameworks",
+    "description": "React 19+, Server Components va AI Agent integratsiyalari. Real dunyoda ishlaydigan scalable (kengayuvchan) SaaS mahsulotlar arxitekturasini noldan qurish.",
+    "thumbnail": "/course-logos/react.svg",
+    "price": 349000,
+    "instructor": {
+      "username": "aidevix_admin"
+    },
+    "videos": [
+      {
+        "_id": "6a21a8d8e0d70e38830eb259",
+        "title": "1-Dars: React nima? Virtual DOM tushunchasi",
+        "description": "React tarixi, SPA, Virtual DOM, React vs Vanilla JS.",
+        "order": 0,
+        "duration": 900,
+        "thumbnail": null
+      },
+      {
+        "_id": "6a21a8d8e0d70e38830eb25b",
+        "title": "2-Dars: Create React App va Vite bilan loyiha yaratish",
+        "description": "CRA vs Vite, fayl struktura, npm/yarn/pnpm.",
+        "order": 1,
+        "duration": 1080,
+        "thumbnail": null
+      },
+      {
+        "_id": "6a21a8d8e0d70e38830eb25d",
+        "title": "3-Dars: JSX sintaksisi",
+        "description": "JSX nima, JS ichida HTML, expressions, fragments.",
+        "order": 2,
+        "duration": 960,
+        "thumbnail": null
+      },
+      {
+        "_id": "6a21a8d9e0d70e38830eb25f",
+        "title": "4-Dars: Komponentlar (Function Components)",
+        "description": "Props, children, default props, component composition.",
+        "order": 3,
+        "duration": 1200,
+        "thumbnail": null
+      },
+      {
+        "_id": "6a21a8d9e0d70e38830eb261",
+        "title": "5-Dars: useState Hook",
+        "description": "State nima, useState sintaksisi, state yangilash, re-render.",
+        "order": 4,
+        "duration": 1440,
+        "thumbnail": null
+      },
+      {
+        "_id": "6a21a8d9e0d70e38830eb263",
+        "title": "6-Dars: useEffect Hook",
+        "description": "Lifecycle, dependency array, cleanup function.",
+        "order": 5,
+        "duration": 1620,
+        "thumbnail": null
+      },
+      {
+        "_id": "6a21a8d9e0d70e38830eb265",
+        "title": "7-Dars: Hodisalar (Events) va Formalar",
+        "description": "onClick, onChange, onSubmit, controlled inputs.",
+        "order": 6,
+        "duration": 1200,
+        "thumbnail": null
+      },
+      {
+        "_id": "6a21a8d9e0d70e38830eb267",
+        "title": "8-Dars: Ro'yxatlar va Shartli Render",
+        "description": "map() bilan ro'yxatlar, key prop, &&, ternary.",
+        "order": 7,
+        "duration": 1080,
+        "thumbnail": null
+      },
+      {
+        "_id": "6a21a8d9e0d70e38830eb269",
+        "title": "9-Dars: useContext va Context API",
+        "description": "Context yaratish, Provider, Consumer, useContext.",
+        "order": 8,
+        "duration": 1440,
+        "thumbnail": null
+      },
+      {
+        "_id": "6a21a8d9e0d70e38830eb26b",
+        "title": "10-Dars: useRef va useMemo",
+        "description": "DOM reference, mutable ref, memoization, performance.",
+        "order": 9,
+        "duration": 1200,
+        "thumbnail": null
+      },
+      {
+        "_id": "6a21a8d9e0d70e38830eb26d",
+        "title": "11-Dars: Custom Hooks",
+        "description": "useFetch, useLocalStorage, useForm custom hook yaratish.",
+        "order": 10,
+        "duration": 1440,
+        "thumbnail": null
+      },
+      {
+        "_id": "6a21a8dae0d70e38830eb26f",
+        "title": "12-Dars: React Router v6",
+        "description": "BrowserRouter, Routes, Route, Link, useNavigate, useParams.",
+        "order": 11,
+        "duration": 1800,
+        "thumbnail": null
+      },
+      {
+        "_id": "6a21a8dae0d70e38830eb271",
+        "title": "13-Dars: API integratsiya (Axios)",
+        "description": "Axios, interceptors, loading states, error handling.",
+        "order": 12,
+        "duration": 1620,
+        "thumbnail": null
+      },
+      {
+        "_id": "6a21a8dae0d70e38830eb273",
+        "title": "14-Dars: React Query (TanStack Query)",
+        "description": "useQuery, useMutation, staleTime, cache invalidation.",
+        "order": 13,
+        "duration": 1800,
+        "thumbnail": null
+      },
+      {
+        "_id": "6a21a8dae0d70e38830eb275",
+        "title": "15-Dars: Performance Optimization",
+        "description": "React.memo, useCallback, code splitting, lazy loading.",
+        "order": 14,
+        "duration": 1440,
+        "thumbnail": null
+      }
+    ],
+    "isActive": true,
+    "category": "react",
+    "viewCount": 36076,
+    "studentsCount": 11200,
+    "rating": 4.9,
+    "ratingCount": 3100,
+    "level": "intermediate",
+    "isFree": false,
+    "totalDuration": 20220,
+    "createdAt": "2026-06-04T16:33:28.500Z",
+    "updatedAt": "2026-10-06T07:57:36.721Z",
+    "metaKeywords": [],
+    "slug": "product-architecture-react-meta-frameworks"
+  },
+  {
+    "_id": "6a21a8d6e0d70e38830eb227",
+    "title": "Logic Engineering: AI-Assisted JS Development",
+    "description": "JavaScript ning murakkab mantiqiy qismlari, asinxron dasturlash va AI yordamida samarali kod yozish strategiyalari. Bu shunchaki sintaksis emas, bu — muhandislik.",
+    "thumbnail": "/course-logos/javascript.svg",
+    "price": 299000,
+    "instructor": {
+      "username": "aidevix_admin"
+    },
+    "videos": [
+      {
+        "_id": "6a21a8d6e0d70e38830eb229",
+        "title": "1-Dars: JavaScript nima? Konsol bilan tanishuv",
+        "description": "console.log, typeof, browser console, Node.js.",
+        "order": 0,
+        "duration": 780,
+        "thumbnail": null
+      },
+      {
+        "_id": "6a21a8d6e0d70e38830eb22b",
+        "title": "2-Dars: O'zgaruvchilar (var, let, const)",
+        "description": "Scope, hoisting, temporal dead zone.",
+        "order": 1,
+        "duration": 1080,
+        "thumbnail": null
+      },
+      {
+        "_id": "6a21a8d6e0d70e38830eb22d",
+        "title": "3-Dars: Ma'lumot turlari va Type Coercion",
+        "description": "String, Number, Boolean, null, undefined, Symbol, BigInt.",
+        "order": 2,
+        "duration": 1200,
+        "thumbnail": null
+      },
+      {
+        "_id": "6a21a8d6e0d70e38830eb22f",
+        "title": "4-Dars: Operatorlar va Shartlar (if, switch)",
+        "description": "Arifmetik, taqqoslash, mantiqiy operatorlar. Ternary.",
+        "order": 3,
+        "duration": 1080,
+        "thumbnail": null
+      },
+      {
+        "_id": "6a21a8d7e0d70e38830eb231",
+        "title": "5-Dars: Sikllar (for, while, for...of, for...in)",
+        "description": "Iteratsiya, break, continue, nested loops.",
+        "order": 4,
+        "duration": 1200,
+        "thumbnail": null
+      },
+      {
+        "_id": "6a21a8d7e0d70e38830eb233",
+        "title": "6-Dars: Funksiyalar (Declaration, Expression, Arrow)",
+        "description": "Parameters, return, default values, rest params.",
+        "order": 5,
+        "duration": 1440,
+        "thumbnail": null
+      },
+      {
+        "_id": "6a21a8d7e0d70e38830eb235",
+        "title": "7-Dars: Massivlar va Metodlar",
+        "description": "map, filter, reduce, forEach, find, some, every, flat.",
+        "order": 6,
+        "duration": 1800,
+        "thumbnail": null
+      },
+      {
+        "_id": "6a21a8d7e0d70e38830eb237",
+        "title": "8-Dars: Ob'ektlar va Destrukturizatsiya",
+        "description": "Object methods, spread, rest, optional chaining.",
+        "order": 7,
+        "duration": 1440,
+        "thumbnail": null
+      },
+      {
+        "_id": "6a21a8d7e0d70e38830eb239",
+        "title": "9-Dars: DOM Manipulation",
+        "description": "querySelector, addEventListener, classList, innerHTML.",
+        "order": 8,
+        "duration": 1800,
+        "thumbnail": null
+      },
+      {
+        "_id": "6a21a8d7e0d70e38830eb23b",
+        "title": "10-Dars: ES6+ Zamonaviy Sintaksis",
+        "description": "Template literals, modules, Set, Map, WeakMap.",
+        "order": 9,
+        "duration": 1200,
+        "thumbnail": null
+      },
+      {
+        "_id": "6a21a8d7e0d70e38830eb23d",
+        "title": "11-Dars: Promises va Async/Await",
+        "description": "Callback hell, Promise chain, async function, error handling.",
+        "order": 10,
+        "duration": 1800,
+        "thumbnail": null
+      },
+      {
+        "_id": "6a21a8d7e0d70e38830eb23f",
+        "title": "12-Dars: Fetch API va HTTP So'rovlar",
+        "description": "GET, POST, headers, JSON, error handling, loading states.",
+        "order": 11,
+        "duration": 1440,
+        "thumbnail": null
+      },
+      {
+        "_id": "6a21a8d7e0d70e38830eb241",
+        "title": "13-Dars: OOP JavaScript (Class, Inheritance)",
+        "description": "class, constructor, extends, super, static methods.",
+        "order": 12,
+        "duration": 1620,
+        "thumbnail": null
+      },
+      {
+        "_id": "6a21a8d7e0d70e38830eb243",
+        "title": "14-Dars: Error Handling va Debugging",
+        "description": "try/catch/finally, custom errors, debugger, VS Code debugging.",
+        "order": 13,
+        "duration": 1080,
+        "thumbnail": null
+      }
+    ],
+    "isActive": true,
+    "category": "javascript",
+    "viewCount": 28953,
+    "studentsCount": 8940,
+    "rating": 4.9,
+    "ratingCount": 2100,
+    "level": "beginner",
+    "isFree": false,
+    "totalDuration": 18960,
+    "createdAt": "2026-06-04T16:33:26.551Z",
+    "updatedAt": "2026-10-06T09:06:34.238Z",
+    "metaKeywords": [],
+    "slug": "logic-engineering-ai-assisted-js-development"
+  },
+  {
+    "_id": "6a21a8d4e0d70e38830eb20c",
+    "title": "Tailwind CSS: Tez va Professional UI",
+    "description": "Utility-first CSS framework. Tez va professional UI yaratish. Dark mode, responsive dizayn, custom komponentlar va Tailwind CSS v3.",
+    "thumbnail": "/course-logos/tailwind.svg",
+    "price": 149000,
+    "instructor": {
+      "username": "aidevix_admin"
+    },
+    "videos": [
+      {
+        "_id": "6a21a8d4e0d70e38830eb20e",
+        "title": "1-Dars: Tailwind nima? O'rnatish va sozlash",
+        "description": "CDN vs npm, tailwind.config.js, PostCSS setup.",
+        "order": 0,
+        "duration": 900,
+        "thumbnail": null
+      },
+      {
+        "_id": "6a21a8d5e0d70e38830eb210",
+        "title": "2-Dars: Utility class mantiqini tushunish",
+        "description": "Tailwind ning asosiy kontseptsiyasi, class nomlash qoidalari.",
+        "order": 1,
+        "duration": 1080,
+        "thumbnail": null
+      },
+      {
+        "_id": "6a21a8d5e0d70e38830eb212",
+        "title": "3-Dars: Ranglar, Matn va Spacing",
+        "description": "text-*, bg-*, p-*, m-*, rounded, shadow classlar.",
+        "order": 2,
+        "duration": 960,
+        "thumbnail": null
+      },
+      {
+        "_id": "6a21a8d5e0d70e38830eb214",
+        "title": "4-Dars: Flexbox va Grid (Tailwind bilan)",
+        "description": "flex, grid, justify-*, items-*, gap-* classlar.",
+        "order": 3,
+        "duration": 1200,
+        "thumbnail": null
+      },
+      {
+        "_id": "6a21a8d5e0d70e38830eb216",
+        "title": "5-Dars: Responsive dizayn (sm, md, lg, xl)",
+        "description": "Breakpoint prefix, mobile-first approach.",
+        "order": 4,
+        "duration": 1080,
+        "thumbnail": null
+      },
+      {
+        "_id": "6a21a8d5e0d70e38830eb218",
+        "title": "6-Dars: Dark Mode",
+        "description": "dark: prefix, class strategy, custom dark colors.",
+        "order": 5,
+        "duration": 960,
+        "thumbnail": null
+      },
+      {
+        "_id": "6a21a8d5e0d70e38830eb21a",
+        "title": "7-Dars: Hover, Focus va boshqa States",
+        "description": "hover:, focus:, active:, group-hover: pseudoclass prefix.",
+        "order": 6,
+        "duration": 840,
+        "thumbnail": null
+      },
+      {
+        "_id": "6a21a8d5e0d70e38830eb21c",
+        "title": "8-Dars: Custom Components (@apply)",
+        "description": "CSS layers, @apply directive, component class yaratish.",
+        "order": 7,
+        "duration": 1080,
+        "thumbnail": null
+      },
+      {
+        "_id": "6a21a8d5e0d70e38830eb21e",
+        "title": "9-Dars: Tailwind bilan Real UI yaratish",
+        "description": "Navbar, Card, Modal, Button komponentlar.",
+        "order": 8,
+        "duration": 1800,
+        "thumbnail": null
+      }
+    ],
+    "isActive": true,
+    "category": "css",
+    "viewCount": 9929,
+    "studentsCount": 2980,
+    "rating": 4.9,
+    "ratingCount": 650,
+    "level": "intermediate",
+    "isFree": false,
+    "totalDuration": 9900,
+    "createdAt": "2026-06-04T16:33:24.856Z",
+    "updatedAt": "2026-10-06T08:03:55.550Z",
+    "metaKeywords": [],
+    "slug": "tailwind-css-tez-va-professional-ui"
+  },
+  {
+    "_id": "6a21a8d2e0d70e38830eb1e7",
+    "title": "Advanced Styling & Animations: Web-Vibe Dizayn",
+    "description": "GSAP, CSS3 animatsiyalar va zamonaviy UI/UX patternlar. Saytni shunchaki chiroyli emas, balki \"tirik\" va interaktiv qilishni professional darajada o'rganasiz.",
+    "thumbnail": "/course-logos/css.svg",
+    "price": 129000,
+    "instructor": {
+      "username": "aidevix_admin"
+    },
+    "videos": [
+      {
+        "_id": "6a21a8d3e0d70e38830eb1e9",
+        "title": "1-Dars: CSS qo'llash usullari (inline, internal, external)",
+        "description": "CSS fayl ulash, cascade va specificity.",
+        "order": 0,
+        "duration": 840,
+        "thumbnail": null
+      },
+      {
+        "_id": "6a21a8d3e0d70e38830eb1eb",
+        "title": "2-Dars: Selektorlar (element, class, id, pseudo)",
+        "description": ":hover, :focus, :first-child va boshqa pseudo-selektorlar.",
+        "order": 1,
+        "duration": 1080,
+        "thumbnail": null
+      },
+      {
+        "_id": "6a21a8d3e0d70e38830eb1ed",
+        "title": "3-Dars: Ranglar va Tipografiya",
+        "description": "color, font-family, font-size, line-height, Google Fonts.",
+        "order": 2,
+        "duration": 960,
+        "thumbnail": null
+      },
+      {
+        "_id": "6a21a8d3e0d70e38830eb1ef",
+        "title": "4-Dars: Box Model (margin, padding, border)",
+        "description": "Box model tushunchasi, element o'lchamlari, box-sizing.",
+        "order": 3,
+        "duration": 1200,
+        "thumbnail": null
+      },
+      {
+        "_id": "6a21a8d3e0d70e38830eb1f1",
+        "title": "5-Dars: Display va Positioning",
+        "description": "block, inline, flex, grid, position: relative/absolute/fixed.",
+        "order": 4,
+        "duration": 1440,
+        "thumbnail": null
+      },
+      {
+        "_id": "6a21a8d3e0d70e38830eb1f3",
+        "title": "6-Dars: Flexbox to'liq kurs",
+        "description": "justify-content, align-items, flex-wrap, flex-grow, order.",
+        "order": 5,
+        "duration": 1800,
+        "thumbnail": null
+      },
+      {
+        "_id": "6a21a8d4e0d70e38830eb1f5",
+        "title": "7-Dars: CSS Grid Layout",
+        "description": "grid-template-columns/rows, gap, grid-area, auto-fit/auto-fill.",
+        "order": 6,
+        "duration": 1800,
+        "thumbnail": null
+      },
+      {
+        "_id": "6a21a8d4e0d70e38830eb1f7",
+        "title": "8-Dars: Responsive dizayn va Media Queries",
+        "description": "@media breakpoints, mobile-first dizayn, fluid layout.",
+        "order": 7,
+        "duration": 1440,
+        "thumbnail": null
+      },
+      {
+        "_id": "6a21a8d4e0d70e38830eb1f9",
+        "title": "9-Dars: CSS Animatsiyalar va Transitions",
+        "description": "transition, animation, @keyframes, transform.",
+        "order": 8,
+        "duration": 1320,
+        "thumbnail": null
+      },
+      {
+        "_id": "6a21a8d4e0d70e38830eb1fb",
+        "title": "10-Dars: CSS Variables va Custom Properties",
+        "description": "--variable, :root, calc(), clamp() funksiyalar.",
+        "order": 9,
+        "duration": 960,
+        "thumbnail": null
+      },
+      {
+        "_id": "6a21a8d4e0d70e38830eb1fd",
+        "title": "11-Dars: Zamonaviy CSS (Glass morphism, Neumorphism)",
+        "description": "backdrop-filter, clip-path, modern design patterns.",
+        "order": 10,
+        "duration": 1200,
+        "thumbnail": null
+      }
+    ],
+    "isActive": true,
+    "category": "css",
+    "viewCount": 14447,
+    "studentsCount": 4210,
+    "rating": 4.8,
+    "ratingCount": 890,
+    "level": "beginner",
+    "isFree": false,
+    "totalDuration": 14040,
+    "createdAt": "2026-06-04T16:33:22.909Z",
+    "updatedAt": "2026-10-06T09:06:02.506Z",
+    "metaKeywords": [],
+    "slug": "advanced-styling-animations-web-vibe-dizayn"
+  },
+  {
+    "_id": "6a21a8d1e0d70e38830eb1b6",
+    "title": "AI-Powered UI/UX Engineering: Zamonaviy Interfeyslar",
+    "description": "AI vositalari (v0.dev, UI-Gen) yordamida professional va semantik interfeyslar qurish. HTML5 va Web-standartlar asosida mahsulot dizaynini muhandislik darajasida o'rganish.",
+    "thumbnail": "/course-logos/html.svg",
+    "price": 99000,
+    "instructor": {
+      "username": "aidevix_admin"
+    },
+    "videos": [
+      {
+        "_id": "6a21a8d1e0d70e38830eb1b9",
+        "title": "1-Dars: HTML nima? Brauzer qanday ishlaydi?",
+        "description": "Veb qanday ishlashi, HTML va brauzerning o'zaro munosabati.",
+        "order": 0,
+        "duration": 720,
+        "thumbnail": null
+      },
+      {
+        "_id": "6a21a8d1e0d70e38830eb1bc",
+        "title": "2-Dars: Birinchi HTML sahifa",
+        "description": "!DOCTYPE, html, head, body teglar. VS Code sozlamasi.",
+        "order": 1,
+        "duration": 900,
+        "thumbnail": null
+      },
+      {
+        "_id": "6a21a8d1e0d70e38830eb1bf",
+        "title": "3-Dars: Matn teglari (h1-h6, p, span, div)",
+        "description": "Sarlavhalar, paragraflar, inline va block elementlar.",
+        "order": 2,
+        "duration": 1080,
+        "thumbnail": null
+      },
+      {
+        "_id": "6a21a8d1e0d70e38830eb1c2",
+        "title": "4-Dars: Havolalar va rasmlar (a, img)",
+        "description": "href, src atributlar, nisbiy va mutlaq yo'llar.",
+        "order": 3,
+        "duration": 960,
+        "thumbnail": null
+      },
+      {
+        "_id": "6a21a8d2e0d70e38830eb1c5",
+        "title": "5-Dars: Ro'yxatlar (ul, ol, li)",
+        "description": "Tartibli va tartibsiz ro'yxatlar, ichma-ich ro'yxatlar.",
+        "order": 4,
+        "duration": 840,
+        "thumbnail": null
+      },
+      {
+        "_id": "6a21a8d2e0d70e38830eb1c8",
+        "title": "6-Dars: Jadvallar (table, tr, td, th)",
+        "description": "Oddiy va murakkab jadvallar, colspan, rowspan.",
+        "order": 5,
+        "duration": 1200,
+        "thumbnail": null
+      },
+      {
+        "_id": "6a21a8d2e0d70e38830eb1cb",
+        "title": "7-Dars: Formalar (form, input, button)",
+        "description": "Input turlari, placeholder, required, form validation.",
+        "order": 6,
+        "duration": 1440,
+        "thumbnail": null
+      },
+      {
+        "_id": "6a21a8d2e0d70e38830eb1ce",
+        "title": "8-Dars: Semantik HTML5 elementlar",
+        "description": "header, nav, main, section, article, footer elementlari.",
+        "order": 7,
+        "duration": 1080,
+        "thumbnail": null
+      },
+      {
+        "_id": "6a21a8d2e0d70e38830eb1d2",
+        "title": "9-Dars: Multimedia (video, audio, iframe)",
+        "description": "HTML5 media elementlari, YouTube embed.",
+        "order": 8,
+        "duration": 960,
+        "thumbnail": null
+      },
+      {
+        "_id": "6a21a8d2e0d70e38830eb1d5",
+        "title": "10-Dars: Meta teglar va SEO asoslari",
+        "description": "meta charset, viewport, description, og: teglar.",
+        "order": 9,
+        "duration": 840,
+        "thumbnail": null
+      }
+    ],
+    "isActive": true,
+    "category": "html",
+    "viewCount": 18691,
+    "studentsCount": 5820,
+    "rating": 4.7,
+    "ratingCount": 1240,
+    "level": "beginner",
+    "isFree": false,
+    "totalDuration": 10020,
+    "createdAt": "2026-06-04T16:33:21.484Z",
+    "updatedAt": "2026-10-06T08:04:40.691Z",
+    "metaKeywords": [],
+    "slug": "ai-powered-ui-ux-engineering-zamonaviy-interfeyslar"
+  }
+]

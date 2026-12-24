@@ -1,21 +1,10 @@
 import { Metadata } from 'next';
-import { SSR_API_BASE_URL } from '@utils/constants';
+import { getCourse } from '@/utils/courseApi';
 import { safeJsonLd } from '@utils/jsonLd';
 
 interface Props {
   params: Promise<{ id: string }>;
   children: React.ReactNode;
-}
-
-async function fetchCourse(id: string) {
-  try {
-    const res = await fetch(`${SSR_API_BASE_URL}courses/${id}`, { next: { revalidate: 3600 } });
-    if (!res.ok) return null;
-    const data = await res.json();
-    return data?.data?.course || null;
-  } catch {
-    return null;
-  }
 }
 
 function absoluteUrl(src: string | undefined): string | null {
@@ -33,7 +22,7 @@ function isoDurationFromMinutes(totalMinutes: number | undefined): string | null
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { id } = await params;
-  const course = await fetchCourse(id);
+  const course = await getCourse(id);
   if (!course) {
     return {
       title: 'Kurs topilmadi',
@@ -87,7 +76,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 export default async function CourseLayout({ params, children }: Props) {
   const { id } = await params;
-  const course = await fetchCourse(id);
+  const course = await getCourse(id);
   if (!course) return <>{children}</>;
 
   // SEO-007: JSON-LD'da ham canonical slug URL
