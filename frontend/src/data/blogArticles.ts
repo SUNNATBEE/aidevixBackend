@@ -253,28 +253,49 @@ export const BLOG_ARTICLES: BlogArticle[] = [
   },
   {
     slug: 'chatgpt-nima-qanday-foydalanish',
-    title: 'ChatGPT\'dan qanday to\'g\'ri foydalanish kerak? | To\'liq qo\'llanma',
+    title: "ChatGPT dan foydalanish: 4 qadam va tayyor so'rovlar",
     description:
-      "Siz ChatGPT\'dan to'g'ri foydalanyapsizmi? Ushbu o'quv qo'llanmada AI'ni ishda, o'qish va dasturlashda 10 barobar samarali ishlatish sirlarini o'rganasiz.",
+      "ChatGPT dan foydalanishni 4 qadamda boshlang: kirish, bepul reja, o'zbekcha savol yozish. O'qish, ish va kod uchun nusxa olib ishlatiladigan tayyor so'rovlar.",
     keywords: [
+      'chatgpt dan foydalanish', 'chatgpt dan bepul foydalanish', 'chatgpt yozish', 'chatgpt dan foydalanish qoidalari',
       'chatgpt', 'chatgpt nima', 'chatgpt qanday ishlatiladi', 'chatgpt o\'zbekcha',
       'chatgpt o\'zbek tilida', 'chat gpt', 'openai', 'ai chat', 'suniy intellekt chat',
     ],
     category: 'ai',
     date: '2026-07-04',
+    updated: '2026-12-24',
     readMinutes: 7,
     excerpt:
-      "ChatGPT — dunyodagi eng mashhur AI yordamchi. Uni o'qish, ish va dasturlashda qanday samarali ishlatishni o'rganamiz.",
+      "ChatGPT'ga qanday kirish, savolni qanday yozish va qaysi so'rovlardan boshlash kerak: 4 qadam va tayyor namunalar.",
     blocks: [
+      { type: 'p', text: "ChatGPT dan foydalanish uchun chatgpt.com saytini yoki OpenAI'ning rasmiy ilovasini oching, hisobingizga kiring va savolingizni o'zbek tilida yozing. Boshlash uchun bepul reja yetadi. Javob yoqmasa, yangi suhbat ochmang: shu yerning o'zida nimani o'zgartirish kerakligini yozing." },
+      { type: 'h2', text: "ChatGPT dan foydalanish: 4 qadam" },
+      { type: 'ul', items: [
+        "1. chatgpt.com saytiga kiring yoki ilovani App Store yoki Google Play'dan yuklab oling. Ishlab chiquvchi OpenAI ekanini tekshiring: o'xshash nomli begona ilovalar ko'p",
+        "2. Email yoki Google hisobingiz bilan ro'yxatdan o'ting",
+        "3. Savolni oddiy tilda, odamga yozgandek yozing va nima uchun kerakligini ayting",
+        "4. Javobni aniqlashtiring: \"qisqartir\", \"misol keltir\", \"oddiyroq tushuntir\"",
+      ] },
+      { type: 'h2', text: "ChatGPT'ga qanday yozish kerak: tayyor so'rovlar" },
+      { type: 'p', text: "Quyidagi so'rovlardan nusxa oling va qavs ichini o'zingiznikiga almashtiring." },
+      { type: 'ul', items: [
+        "O'qish: \"[mavzu]ni maktab o'quvchisiga tushuntirgandek tushuntir, keyin 5 ta test savoli ber\"",
+        "Insho: \"[mavzu] bo'yicha insho rejasini tuz: kirish, 3 ta asosiy fikr, xulosa. Matnni o'zim yozaman\"",
+        "Ingliz tili: \"Men bilan ingliz tilida suhbatlash. Har javobimdan keyin xatolarimni o'zbekcha tushuntir\"",
+        "Ish xati: \"Mijozga xushmuomala javob yoz: [vaziyat]. 5 gapdan oshmasin\"",
+        "Uzun matn: \"Shu matndan 5 ta asosiy fikrni ajrat: [matn]\"",
+        "Kod: \"Bu kod nima qiladi? Qatorma-qator tushuntir: [kod]\"",
+      ] },
+      { type: 'h2', text: "ChatGPT nima?" },
       { type: 'p', text: "ChatGPT — OpenAI kompaniyasi yaratgan sun'iy intellekt asosidagi suhbat yordamchisi. U savollarga javob beradi, matn yozadi, kod tushuntiradi, tarjima qiladi va deyarli har qanday intellektual vazifada ko'maklashadi. Eng muhimi — u o'zbek tilini ham tushunadi." },
       { type: 'h2', text: 'ChatGPT qanday ishlaydi?' },
       { type: 'p', text: "ChatGPT — katta til modeli (LLM). U internetdagi milliardlab matnlardan o'rganib, savolingizga eng mos javobni so'zma-so'z bashorat qilib quradi. Bu shuni anglatadiki, u \"bilim bazasi\" emas — ba'zan ishonchli ohangda xato ma'lumot ham berishi mumkin. Shuning uchun muhim faktlarni doim tekshiring." },
-      { type: 'h2', text: "Qanday boshlash mumkin?" },
+      { type: 'h2', text: "ChatGPT dan foydalanish qoidalari" },
       { type: 'ul', items: [
-        "chat.openai.com saytiga kiring yoki mobil ilovasini yuklab oling",
-        "Bepul hisob oching — asosiy imkoniyatlar bepul rejada ham bor",
-        "Savolingizni oddiy tilda, xuddi insonga yozgandek yozing",
-        "Javob yoqmasa — aniqlashtiring: \"qisqartir\", \"misol bilan tushuntir\"",
+        "Parol, karta raqami va pasport ma'lumotlarini yozmang",
+        "Sana, raqam, qonun va dori haqidagi javoblarni rasmiy manbadan tekshiring",
+        "Kompaniyaning maxfiy hujjatlarini rahbariyat ruxsatisiz yuklamang",
+        "Tayyor javobni o'z ishingiz deb topshirmang: avval tushunib, o'z so'zingiz bilan yozing",
       ] },
       { type: 'h2', text: "O'qishda qanday foydalansa bo'ladi?" },
       { type: 'p', text: "ChatGPT — 24/7 ishlaydigan shaxsiy repetitor. Tushunmagan mavzuni \"menga 12 yoshli bolaga tushuntirgandek tushuntir\" deb so'rang. Mavzu bo'yicha test savollari tuzdiring, insho rejasini oling yoki ingliz tilida suhbat mashqi qiling. Lekin tayyor javobni ko'chirish o'rniga tushunish uchun ishlating — aks holda o'zingizga zarar qilasiz." },
@@ -290,7 +311,7 @@ export const BLOG_ARTICLES: BlogArticle[] = [
       { type: 'cta', text: "Jamoangizni ChatGPT, Claude va Gemini bilan samarali ishlashga o'rgatamiz — kompaniyalar uchun korporativ AI trening", href: '/xizmatlar/korporativ-ai-trening', label: 'Korporativ AI trening' },
     ],
     faq: [
-      { q: 'ChatGPT bepulmi?', a: "Ha, asosiy versiyasi bepul. Pullik rejada kuchliroq modellar, tezroq javob va qo'shimcha imkoniyatlar beriladi." },
+      { q: 'ChatGPT dan bepul foydalanish mumkinmi?', a: "Ha, bepul reja bor, lekin unda foydalanish cheklovlari mavjud. Pullik rejada kuchliroq modellar, tezroq javob va qo'shimcha imkoniyatlar beriladi." },
       { q: 'ChatGPT o\'zbek tilini biladimi?', a: "Ha, ChatGPT o'zbek tilida savol tushunadi va javob beradi. Murakkab texnik mavzularda inglizcha so'rov ba'zan aniqroq natija beradi." },
       { q: 'ChatGPT bergan ma\'lumotga ishonsa bo\'ladimi?', a: "Ehtiyot bo'ling — u ba'zan ishonchli ohangda xato ma'lumot beradi (gallyutsinatsiya). Muhim faktlarni mustaqil manbadan tekshiring." },
     ],
@@ -347,19 +368,31 @@ export const BLOG_ARTICLES: BlogArticle[] = [
 
   {
     slug: 'python-organish-yol-xaritasi',
-    title: "Python o'rganish: noldan boshlovchilar uchun yo'l xaritasi",
+    title: "Python o'rganish 0 dan: 3 bosqichli reja va mashqlar",
     description:
-      "Python dasturlash tilini noldan o'rganish bo'yicha to'liq yo'l xaritasi: nimadan boshlash, qancha vaqt ketadi va qanday loyihalar qilish kerak. O'zbek tilida.",
+      "Python'ni 0 dan o'rganish rejasi o'zbek tilida: birinchi hafta kunma-kun, 3 bosqich, mashqlar va loyiha g'oyalari. Nimadan boshlash va qancha vaqt ketishi.",
     keywords: [
-      'python o\'rganish', 'python darslari', 'python o\'zbek tilida', 'python kurslari',
+      'python 0 dan o\'rganish', 'python o\'rganish', 'python darslari', 'python o\'zbek tilida', 'python kurslari',
       'python noldan', 'python dasturlash', 'python yo\'l xaritasi', 'python nima uchun kerak',
     ],
     category: 'ai',
     date: '2026-07-04',
+    updated: '2026-12-24',
     readMinutes: 9,
     excerpt:
       "Python — dunyodagi eng mashhur va o'rganish eng oson dasturlash tili. Noldan professional darajagacha yo'l xaritasi.",
     blocks: [
+      { type: 'p', text: "Python'ni 0 dan o'rganish uchun avval asoslarni o'zlashtiring (1–2 oy), keyin kichik loyiha qiling (2–3 oy) va shundan so'ng yo'nalish tanlang: AI, backend yoki avtomatlashtirish. Oldindan dasturlashni bilish shart emas. Kompyuter va kuniga 1 soat yetadi." },
+      { type: 'h2', text: "Birinchi hafta: kunma-kun reja" },
+      { type: 'ul', items: [
+        "1-kun: python.org saytidan Python'ni o'rnating va `print(\"Salom\")` kodini ishga tushiring",
+        "2-kun: o'zgaruvchilar. Ismingiz va yoshingizni saqlab, ekranga chiqaring",
+        "3-kun: sonlar va `input()`. Ikki sonni qo'shadigan dastur yozing",
+        "4-kun: `if` va `else`. Son juft yoki toqligini aniqlang",
+        "5-kun: `for` sikli. Ko'paytirish jadvalini chiqaring",
+        "6-kun: ro'yxatlar. Xaridlar ro'yxatiga mahsulot qo'shing va o'chiring",
+        "7-kun: hammasini birlashtirib, son topish o'yinini yozing",
+      ] },
       { type: 'p', text: "Python — dunyoda eng ko'p ishlatiladigan dasturlash tillaridan biri va yangi boshlovchilar uchun eng qulay tanlov. Sintaksisi oddiy ingliz tiliga o'xshaydi, shuning uchun birinchi dasturingizni bir necha daqiqada yozasiz. Python sun'iy intellekt, ma'lumotlar tahlili, veb-backend va avtomatlashtirishda yetakchi til." },
       { type: 'h2', text: 'Nega aynan Python?' },
       { type: 'ul', items: [

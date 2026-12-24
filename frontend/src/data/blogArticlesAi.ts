@@ -115,20 +115,29 @@ export const AI_BUSINESS_ARTICLES: BlogArticle[] = [
 
   {
     slug: 'ai-agent-nima-qanday-quriladi',
-    title: "AI agent nima va u qanday quriladi? Oddiy tilda tushuntiramiz",
+    title: "AI agent nima? Chatbotdan farqi, misol va 6 bosqich",
     description:
-      "AI agent nima, chatbotdan farqi, qanday ishlaydi (tool calling, RAG, rejalashtirish) va O'zbekistonda AI agentni kim quradi. Aidevix asoschisi Sunnatbek Yusupovdan qo'llanma.",
+      "AI agent nima: vazifani o'zi rejalashtirib, bajaradigan dastur. Chatbotdan farqi, oddiy misol, 4 ta qismi va uni qurishning 6 bosqichi o'zbek tilida.",
     keywords: [
       'AI agent nima', 'AI agent qanday quriladi', 'AI agent yaratish', 'avtonom AI agent', 'tool calling nima',
       'RAG nima', "AI agent O'zbekiston", 'agentic AI', 'LLM agent', 'AI agent Telegram',
     ],
     category: 'ai',
     date: '2026-11-03',
+    updated: '2026-12-24',
     readMinutes: 8,
     author: 'sunnatbek',
     excerpt:
       "AI agent — vazifani tushunib, vositalarni o'zi chaqirib, ishni oxirigacha bajaradigan dastur. U qanday ishlaydi, nimadan quriladi va O'zbekistonda kim quradi — oddiy tilda.",
     blocks: [
+      { type: 'p', text: "AI agent — maqsadni tushunib, uni qadamlarga bo'ladigan va kerakli vositalarni (baza, CRM, Telegram) o'zi ishlatib, ishni bajaradigan sun'iy intellekt dasturi. Chatbot savolga javob beradi, AI agent esa ishni qiladi." },
+      { type: 'h2', text: "AI agent va chatbot farqi" },
+      { type: 'ul', items: [
+        "Chatbot: \"Buyurtmam qayerda?\" degan savolga tayyor javob yozadi",
+        "AI agent: buyurtmani bazadan topadi, holatini aytadi, kechiksa operatorga xabar beradi",
+        "Chatbot yetarli: savollar bir xil va javoblari o'zgarmasa",
+        "AI agent kerak: ish bir necha qadamdan iborat bo'lib, boshqa tizimlarga ulanishni talab qilsa",
+      ] },
       { type: 'p', text: "ChatGPT'dan savol so'rasangiz — javob beradi. AI agent esa «shu mijozga o'tgan oy uchun hisob-faktura tuzib, Telegramga yubor» desangiz, bazadan ma'lumot oladi, hujjat tuzadi, tekshiradi va yuboradi. Farq — harakat qilish qobiliyatida. 2026-yilda O'zbekistonda ham agentic AI haqida ko'p gapirilmoqda: banklar qarzdorlik va qo'llab-quvvatlashda AI agentlardan foydalanmoqda, kompaniyalar o'zbek tilida gaplashadigan agentlarni taqdim etmoqda. Keling, bu narsa ichida nima borligini tushunamiz." },
       { type: 'h2', text: "AI agentning 4 ta tarkibiy qismi" },
       { type: 'ul', items: [
