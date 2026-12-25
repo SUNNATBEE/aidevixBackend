@@ -10,7 +10,12 @@ export type CourseCategoryMeta = {
   description: string; // meta description
   keywords: string[];
   intro: string; // sahifa kirish matni
+  sections?: { heading: string; text?: string; items?: string[] }[]; // kurslar ostidagi qo'shimcha matn
+  before?: string; // boshlang'ich kurs bo'lmasa: avval nimani bilish kerak
 };
+
+// Kurs kartochkasidan FAQ uchun kerak bo'ladigan maydonlar
+export type CategoryCourse = { title?: string; level?: string; price?: number };
 
 export const COURSE_CATEGORIES: CourseCategoryMeta[] = [
   {
@@ -46,12 +51,33 @@ export const COURSE_CATEGORIES: CourseCategoryMeta[] = [
   {
     slug: 'nodejs',
     label: 'Node.js',
-    title: 'Node.js va backend kurslari',
+    title: 'Node.js kursi onlayn, o\'zbek tilida',
     description:
-      "Node.js bo'yicha o'zbek tilidagi backend kurslari: Express, REST API, ma'lumotlar bazasi va server dasturlash. Backend dasturchi bo'ling.",
-    keywords: ['node.js kurslari', 'backend kurslari', 'nodejs o\'zbek', 'express kurs', 'rest api o\'rganish', 'server dasturlash'],
+      "Node.js kursi o'zbek tilida: Express.js, MongoDB, JWT xavfsizlik va AI agentlar uchun backend. Onlayn, Toshkent va boshqa shaharlardan o'qish mumkin.",
+    keywords: ['node.js kursi', 'toshkentda node.js kursi', 'node.js kurslari', 'backend kurslari', 'nodejs o\'zbek', 'express kurs', 'rest api o\'rganish', 'server dasturlash'],
     intro:
       "Server tomonidagi dasturlashni Node.js bilan o'rganing. Express, API yaratish va ma'lumotlar bazasi bilan ishlash — o'zbek tilida.",
+    before: "Avval JavaScript asoslarini bilish kerak: o'zgaruvchilar, funksiyalar, massivlar va asinxron kod.",
+    sections: [
+      {
+        heading: 'Node.js nima va nima uchun kerak?',
+        text: "Node.js JavaScript kodini brauzerdan tashqarida, serverda ishga tushiradi. Shu sababli frontend uchun JavaScript o'rgangan odam ayni shu tilda server, API va botlar yozishi mumkin.",
+      },
+      {
+        heading: "Kursda nimalar o'tiladi?",
+        items: [
+          'Node.js va Express.js: server va API yozish',
+          "MongoDB: ma'lumotlar bazasi bilan ishlash",
+          'JWT: foydalanuvchini tanish va himoya',
+          'AI agentlar uchun backend',
+          'Yuqori yuklamali tizimlar arxitekturasi',
+        ],
+      },
+      {
+        heading: "Toshkentda Node.js kursini qanday o'qish mumkin?",
+        text: "Aidevix kursi onlayn: darslarni Toshkentdan ham, boshqa shahardan ham ko'rish mumkin, markazga borish shart emas. Kompyuter va internet yetarli.",
+      },
+    ],
   },
   {
     slug: 'typescript',
@@ -86,12 +112,33 @@ export const COURSE_CATEGORIES: CourseCategoryMeta[] = [
   {
     slug: 'security',
     label: 'Kiberxavfsizlik',
-    title: 'Kiberxavfsizlik Kurslari: O\'zbekistonda Etik Xaker Bo\'ling',
+    title: 'Kiberxavfsizlik kurslari o\'zbek tilida, onlayn',
     description:
-      "2026-yilning eng talab yuqori sohasi — kiberxavfsizlikni o'zbek tilida o'rganing! Veb-xavfsizlik, etik xakerlik va tizim himoyasi sirlarini amaliyotda sinab ko'ring.",
-    keywords: ['kiberxavfsizlik kurslari', 'cyber security o\'zbek', 'etik xakerlik', 'veb xavfsizlik', 'axborot xavfsizligi kurs'],
+      "Kiberxavfsizlik kursi o'zbek tilida: SQLi, XSS va CSRF zaifliklari, Kali Linux va Bug Bounty. Kimga mos, nimani oldin bilish kerak va narxi.",
+    keywords: ['kiberxavfsizlik kurslari', 'kiberxavfsizlik asoslari kursi', 'toshkentda kiberxavfsizlik kursi', 'cyber security o\'zbek', 'etik xakerlik', 'veb xavfsizlik', 'axborot xavfsizligi kurs'],
     intro:
-      "Eng talab yuqori sohalardan biri — kiberxavfsizlikni o'zbek tilida o'rganing. Himoya usullari va xavfsiz dasturlash.",
+      "Kiberxavfsizlikni o'zbek tilida o'rganing: veb-saytlardagi zaifliklarni topish, himoya usullari va xavfsiz dasturlash.",
+    before: "Avval veb-sayt qanday ishlashini bilish kerak: HTML, JavaScript asoslari, HTTP so'rovlar va oddiy SQL.",
+    sections: [
+      {
+        heading: "Kiberxavfsizlik mutaxassisi nima qiladi?",
+        text: "Sayt, ilova va tarmoqdagi zaif joylarni hujumchidan oldin topadi va yopishga yordam beradi. Etik xaker buni faqat tizim egasining ruxsati bilan qiladi: ruxsatsiz kirish qonunga zid.",
+      },
+      {
+        heading: "Kursda nimalar o'tiladi?",
+        items: [
+          "SQLi: ma'lumotlar bazasiga begona so'rov yuborish va undan himoya",
+          "XSS: sahifaga begona kod qo'shish va undan himoya",
+          "CSRF: foydalanuvchi nomidan soxta so'rov yuborish va undan himoya",
+          'Kali Linux dasturlari bilan ishlash',
+          "Bug Bounty: topilgan zaiflik haqida kompaniyaga qonuniy xabar berish",
+        ],
+      },
+      {
+        heading: "Toshkentda kiberxavfsizlik kursini qanday o'qish mumkin?",
+        text: "Aidevix kursi onlayn: darslarni Toshkentdan ham, boshqa shahardan ham ko'rish mumkin, markazga borish shart emas.",
+      },
+    ],
   },
   {
     slug: 'telegram',
@@ -141,21 +188,38 @@ export const getCategory = (slug: string): CourseCategoryMeta | undefined =>
 // Har kategoriya sahifasi uchun FAQ — savol-javob o'sha yo'nalishga xos (label bilan),
 // shuning uchun har sahifa o'ziga xos kontent oladi (thin/duplicate emas). Ham UI'da,
 // ham FAQPage JSON-LD sifatida ishlatiladi.
-export const buildCategoryFaq = (cat: CourseCategoryMeta): { q: string; a: string }[] => [
+const sum = (n: number) => `${String(n).replace(/\B(?=(\d{3})+$)/g, ' ')} so'm`;
+
+export const buildCategoryFaq = (cat: CourseCategoryMeta, courses: CategoryCourse[] = []): { q: string; a: string }[] => {
+  const prices = courses.map((c) => Number(c.price)).filter((n) => n > 0).sort((a, b) => a - b);
+  // Yo'nalishda boshlang'ich daraja kursi bo'lmasa, "tajriba shart emas" deb yozmaymiz.
+  const needsBasics = courses.length > 0 && !courses.some((c) => c.level === 'beginner');
+  return [
   {
     q: `${cat.label} kurslari o'zbek tilidami?`,
     a: `Ha, ${cat.label} bo'yicha barcha darslar, amaliy topshiriqlar va izohlar to'liq o'zbek tilida. ${cat.intro}`,
   },
   {
-    q: `${cat.label}ni noldan o'rgansam bo'ladimi?`,
-    a: `Ha. ${cat.label} kurslari boshlang'ich darajadan boshlab, bosqichma-bosqich murakkablashib boradi. Oldindan tajriba shart emas — asoslardan boshlab amaliy loyihalargacha olib boramiz.`,
+    q: `${cat.label} yo'nalishini noldan o'rgansam bo'ladimi?`,
+    a: needsBasics
+      ? `Butunlay noldan emas: bu yo'nalishdagi kurslar o'rta va yuqori daraja uchun. ${cat.before ?? "Avval HTML va JavaScript asoslarini bilish kerak."} Hozir noldan boshlayotgan bo'lsangiz, avval HTML va JavaScript kurslaridan boshlang.`
+      : `Ha. ${cat.label} kurslari boshlang'ich darajadan boshlab, bosqichma-bosqich murakkablashib boradi. Oldindan tajriba shart emas — asoslardan boshlab amaliy loyihalargacha olib boramiz.`,
   },
+  ...(prices.length
+    ? [{
+        q: `${cat.label} kursi qancha turadi?`,
+        a: prices[0] === prices[prices.length - 1]
+          ? `${cat.label} bo'yicha kurs narxi: ${sum(prices[0])}.`
+          : `${cat.label} bo'yicha kurslar narxi ${sum(prices[0])}dan ${sum(prices[prices.length - 1])}gacha. Har bir kursning narxi uning sahifasida ko'rsatilgan.`,
+      }]
+    : []),
   {
     q: `${cat.label} kursini tugatgach sertifikat beriladimi?`,
     a: `Ha, kursni yakunlab, topshiriq va testlardan o'tganingizdan so'ng tekshiriladigan raqamli sertifikat olasiz va uni portfolio yoki rezyumeda ishlatishingiz mumkin.`,
   },
   {
-    q: `${cat.label}ni o'rganish nimaga kerak?`,
+    q: `${cat.label} yo'nalishini o'rganish nimaga kerak?`,
     a: `${cat.description}`,
   },
-];
+  ];
+};

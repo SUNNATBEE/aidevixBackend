@@ -7,8 +7,9 @@ export const AI_BUSINESS_ARTICLES: BlogArticle[] = [
   {
     slug: 'ozbekistonda-ai-joriy-qilish',
     title: "O'zbekistonda sun'iy intellektni joriy qilish: biznes uchun 2026 qo'llanma",
+    seoTitle: "Biznesga AI joriy qilish: O'zbekiston uchun qo'llanma",
     description:
-      "O'zbekistonda biznesga AI joriy qilish: qayerdan boshlash, qaysi jarayonlar birinchi, narxlar, xavflar va kimga murojaat qilish. Aidevix asoschisi Sunnatbek Yusupovdan amaliy qo'llanma.",
+      "Biznesga AI joriy qilish: qayerdan boshlash, qaysi jarayonlar birinchi, narxlar va xavflar. Aidevix asoschisi Sunnatbek Yusupovdan amaliy qo'llanma.",
     keywords: [
       "O'zbekistonda sun'iy intellektni joriy qilish", 'AI joriy qilish biznes', "AI integratsiya O'zbekiston",
       "sun'iy intellekt biznes O'zbekiston", 'AI strategiya', 'AI joriy qilish narxi', 'AI konsalting',
@@ -61,8 +62,9 @@ export const AI_BUSINESS_ARTICLES: BlogArticle[] = [
   {
     slug: 'biznesni-ai-bilan-avtomatlashtirish',
     title: "Biznes jarayonlarini AI bilan avtomatlashtirish: qayerdan boshlash (amaliy misollar)",
+    seoTitle: "Biznesni AI bilan avtomatlashtirish: 7 ta misol",
     description:
-      "Savdo, mijozlar xizmati, hujjatlar va hisobotlarni sun'iy intellekt bilan avtomatlashtirish — O'zbekiston biznesi uchun 7 ta real misol, vositalar va xatolar. Aidevix tajribasi.",
+      "Savdo, mijozlar xizmati, hujjatlar va hisobotlarni AI bilan avtomatlashtirish: O'zbekiston biznesi uchun 7 ta misol, vositalar va xatolar.",
     keywords: [
       'biznesni AI bilan avtomatlashtirish', 'jarayonlarni avtomatlashtirish', "AI avtomatlashtirish O'zbekiston",
       'Telegram bot AI', 'hujjatlarni avtomatlashtirish', 'CRM AI integratsiya', 'n8n', 'AI workflow',
@@ -181,8 +183,9 @@ export const AI_BUSINESS_ARTICLES: BlogArticle[] = [
   {
     slug: 'ozbekistonda-ai-organish-kimdan',
     title: "O'zbekistonda sun'iy intellektni kimdan va qayerda o'rganish mumkin? (2026)",
+    seoTitle: "Sun'iy intellektni qayerda o'rganish mumkin? (2026)",
     description:
-      "O'zbekistonda AI o'rganish: o'zbek tilidagi kurslar, korporativ treninglar, mentorlar va bepul manbalar. Kimga murojaat qilish, nimadan boshlash — Aidevix asoschisi Sunnatbek Yusupov.",
+      "O'zbekistonda AI o'rganish: o'zbek tilidagi kurslar, korporativ treninglar, mentorlar va bepul manbalar. Kimga murojaat qilish va nimadan boshlash.",
     keywords: [
       "O'zbekistonda AI o'rganish", "sun'iy intellekt kurslari O'zbekiston", 'AI kurslari o\'zbek tilida',
       "AI o'qituvchi", 'AI mentor Toshkent', 'korporativ AI trening', 'prompt engineering kursi',

@@ -12,6 +12,7 @@ export type ArticleBlock =
 export type BlogArticle = {
   slug: string;
   title: string; // brandsiz — template "| Aidevix" qo'shadi
+  seoTitle?: string; // qidiruv natijasi uchun qisqa sarlavha (55 belgigacha); h1 — title
   description: string; // meta description (~150 belgi)
   keywords: string[];
   category: string;
@@ -431,6 +432,7 @@ export const BLOG_ARTICLES: BlogArticle[] = [
   {
     slug: 'it-kasblari-va-maoshlari',
     title: "IT kasblari va maoshlari: qaysi yo'nalishni tanlash kerak (2026)",
+    seoTitle: "IT kasblari va maoshlari 2026: qaysi birini tanlash",
     description:
       "O'zbekistonda va dunyoda IT kasblari, ularning maoshlari va talab darajasi: frontend, backend, AI, kiberxavfsizlik, dizayn. Qaysi IT kasb sizga mos?",
     keywords: [
@@ -571,6 +573,7 @@ export const BLOG_ARTICLES: BlogArticle[] = [
   {
     slug: 'frontend-developer-qanday-bolish',
     title: 'Frontend developer qanday bo\'lish mumkin: to\'liq yo\'l xaritasi',
+    seoTitle: "Frontend developer bo'lish: to'liq yo'l xaritasi",
     description:
       "Frontend developer bo'lish uchun nimalarni o'rganish kerak: HTML, CSS, JavaScript, React. Bosqichma-bosqich yo'l xaritasi va ishga kirish maslahatlari.",
     keywords: [
@@ -756,8 +759,9 @@ export const BLOG_ARTICLES: BlogArticle[] = [
   {
     slug: 'freelance-dasturchi-qanday-boshlash',
     title: 'Freelance dasturchi bo\'lish: birinchi buyurtmagacha yo\'l',
+    seoTitle: "Freelance dasturchi bo'lish: birinchi buyurtma",
     description:
-      "Freelance dasturlashni qanday boshlash kerak: qaysi platformalar, portfolio, birinchi mijoz topish va narx belgilash. O'zbekistonlik dasturchilar uchun amaliy qo'llanma.",
+      "Freelance dasturlashni qanday boshlash kerak: platformalar, portfolio, birinchi mijoz va narx belgilash. O'zbekistonlik dasturchilar uchun qo'llanma.",
     keywords: [
       'freelance', 'frilanser bo\'lish', 'freelance dasturchi', 'freelance qanday boshlash',
       'upwork o\'zbekiston', 'masofaviy ish', 'freelance ish topish', 'uydan turib ishlash it',
