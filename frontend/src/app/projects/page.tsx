@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   // Brandsiz — root template "| Aidevix" qo'shadi
   title: "Loyihalar — biz qurgan production saytlar",
   description:
-    "Aidevix jamoasi ishlab chiqqan real production loyihalar: econur.uz (gilam yuvish xizmati) va autokran.uz (avtokran ijarasi). Web-sayt ishlab chiqish, dizayn va SEO — g'oyadan production'gacha.",
+    "Aidevix jamoasi qurgan ishlab turgan saytlar: econur.uz (gilam yuvish) va autokran.uz (avtokran ijarasi). Veb-sayt ishlab chiqish, dizayn va SEO.",
   alternates: { canonical: '/projects' },
   openGraph: {
     title: 'Aidevix loyihalari — portfolio',

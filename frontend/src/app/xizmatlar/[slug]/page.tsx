@@ -20,7 +20,7 @@ export async function generateMetadata(
 
   const url = `${BASE}/xizmatlar/${service.slug}`;
   return {
-    title: service.title,
+    title: service.seoTitle,
     description: service.description,
     keywords: service.keywords,
     alternates: { canonical: url },

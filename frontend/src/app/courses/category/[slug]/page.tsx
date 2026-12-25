@@ -15,6 +15,8 @@ type Course = {
   description?: string;
   thumbnail?: string;
   category?: string;
+  level?: string;
+  price?: number;
 };
 
 // Barcha kategoriya sahifalari build vaqtida generatsiya qilinadi (SSG).
@@ -73,7 +75,7 @@ export default async function CategoryPage(
 
   const courses = await getCoursesByCategory(slug);
   const url = `${BASE}/courses/category/${cat.slug}`;
-  const faq = buildCategoryFaq(cat);
+  const faq = buildCategoryFaq(cat, courses);
 
   const faqSchema = {
     '@context': 'https://schema.org',
@@ -211,6 +213,18 @@ export default async function CategoryPage(
             </Link>
           </div>
         )}
+
+        {cat.sections?.map((section) => (
+          <section key={section.heading} className="mt-12 max-w-3xl">
+            <h2 className="font-display text-2xl font-black mb-4">{section.heading}</h2>
+            {section.text && <p className="text-base-content/70 leading-relaxed">{section.text}</p>}
+            {section.items && (
+              <ul className="list-disc pl-5 space-y-2 text-base-content/70 leading-relaxed marker:text-primary">
+                {section.items.map((item) => <li key={item}>{item}</li>)}
+              </ul>
+            )}
+          </section>
+        ))}
 
         {/* FAQ — kategoriyaga xos savol-javob (FAQPage schema yuqorida) */}
         <section className="mt-16 pt-8 border-t border-base-content/10 max-w-3xl">

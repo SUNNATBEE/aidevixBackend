@@ -23,7 +23,7 @@ export async function generateMetadata(
   // (sarlavha bilan) — umumiy og-image.png o'rniga, ijtimoiy tarmoqlarda CTR uchun.
   const ogImage = `${url}/opengraph-image`;
   return {
-    title: article.title, // brandsiz — root template "| Aidevix" qo'shadi
+    title: article.seoTitle || article.title, // brandsiz — root template "| Aidevix" qo'shadi
     description: article.description,
     keywords: article.keywords,
     alternates: { canonical: url },

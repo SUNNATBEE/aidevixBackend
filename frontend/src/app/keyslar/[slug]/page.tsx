@@ -23,8 +23,8 @@ export async function generateMetadata(
 
   const url = `${BASE}/keyslar/${cs.slug}`;
   return {
-    title: `Keys: ${cs.title}`,
-    description: cs.description,
+    title: cs.seoTitle,
+    description: cs.metaDescription,
     keywords: cs.keywords,
     alternates: { canonical: url },
     openGraph: {

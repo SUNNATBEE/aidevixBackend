@@ -11,9 +11,11 @@ export type CaseSection = {
 
 export type CaseStudy = {
   slug: string;
-  title: string; // <h1> + meta title (brandsiz)
+  title: string; // <h1>
+  seoTitle: string; // meta title (brandsiz, 55 belgigacha)
   shortTitle: string;
-  description: string; // meta description
+  description: string; // sahifa va schema uchun to'liq tavsif
+  metaDescription: string; // meta description (160 belgigacha)
   keywords: string[];
   kind: string; // kartochka yorlig'i, masalan "Production LLM · EdTech"
   status: string; // demo / pilot / production + sana
@@ -34,6 +36,8 @@ export const CASE_STUDIES: CaseStudy[] = [
   {
     slug: 'ai-coach',
     title: "Aidevix AI Coach — o'zbek tilidagi production LLM yordamchi va AI kod tahlili",
+    seoTitle: "Aidevix AI Coach qanday qurilgan: ochiq kodli keys",
+    metaDescription: "AI Coach qanday qurilgan: Claude, GPT-4o va Llama zanjiri, real kurs katalogiga ulangan javoblar, 18 tilda kod tahlili va himoya. Manba kodi ochiq.",
     shortTitle: 'Aidevix AI Coach',
     description:
       "Keys: Aidevix platformasidagi AI Coach qanday qurilgan — Claude/GPT-4o/Llama provider zanjiri, real kurs katalogiga ulangan javoblar, 18 tilda AI kod tahlili, rate-limit va prompt-injection himoyasi. Manba kodi ochiq.",
@@ -146,6 +150,8 @@ export const CASE_STUDIES: CaseStudy[] = [
   {
     slug: 'biolife',
     title: "Biolife (IMIR-TRADE GROUP) — ichimlik suvi ishlab chiqaruvchida buyurtma, savdo, hisobot va call-center bo'limlarini AI bilan avtomatlashtirish",
+    seoTitle: "Biolife keysi: savdo va hisobotda AI agentlar",
+    metaDescription: "Biolife uchun Telegram AI buyurtma boti, CRM'ga ulangan savdo agenti, 1C asosida hisobot va call-center qo'ng'iroqlari tahlili qanday qurilgani.",
     shortTitle: "Biolife — biznes bo'limlarini AI avtomatlashtirish",
     description:
       "Keys: O'zbekistonning yirik ichimlik suvi ishlab chiqaruvchisi Biolife (IMIR-TRADE GROUP) uchun Telegram AI buyurtma boti, CRM'ga ulangan savdo agenti, 1C/ombor asosida hisobot avtomatlashtirish va call-center qo'ng'iroqlarini matnga o'girib tahlil qilish. Claude va Gemini. Natija raqamlari e'lon qilinmagan.",
